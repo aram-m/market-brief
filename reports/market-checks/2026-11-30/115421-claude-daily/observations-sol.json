@@ -1,0 +1,1484 @@
+{
+  "schemaVersion": 1,
+  "scope": "sol",
+  "chain": "solana",
+  "runId": "2026-11-30T115421-claude-daily",
+  "producer": "claude-local",
+  "discoveryUrl": "https://dexscreener.com/solana?rankBy=trendingScoreH6&order=desc&minMarketCap=1000000&minAge=72&min24HVol=1000000&profile=1",
+  "filters": {
+    "rankBy": "trendingScoreH6",
+    "minMarketCapUsd": 1000000,
+    "minPoolAgeHours": 72,
+    "minPool24hVolumeUsd": 1000000,
+    "profileRequired": true
+  },
+  "discoveryAt": "2026-11-30T07:54:37.624Z",
+  "discoveryStatus": "ok",
+  "metrics": {
+    "window": {
+      "from": "2026-11-30T07:55:34.516Z",
+      "to": "2026-11-30T07:55:34.516Z"
+    },
+    "requests": 1,
+    "failedRequests": []
+  },
+  "marketStatus": "complete",
+  "counts": {
+    "discoveredPools": 21,
+    "resolvedPools": 21,
+    "unresolvedPools": 0,
+    "unexpectedPools": 0,
+    "excludedPools": 2,
+    "tokens": 16,
+    "hiddenTokens": 7,
+    "autoHiddenTokens": 1,
+    "autoHidden": {
+      "quotePricing": 1,
+      "volumeToLiquidity": 0
+    },
+    "displayedTokens": 9
+  },
+  "unresolvedPools": [],
+  "unexpectedPools": [],
+  "excludedPools": [
+    {
+      "pairAddress": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+      "base": {
+        "id": "solana:2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+        "symbol": "PYUSD"
+      },
+      "quote": {
+        "id": "solana:EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC"
+      },
+      "reason": "base is PYUSD (stablecoin), excluded by contract"
+    },
+    {
+      "pairAddress": "8Pm2kZpnxD3hoMmt4bjStX2Pw2Z9abpbHzZxMPqxPmie",
+      "base": {
+        "id": "solana:So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "quote": {
+        "id": "solana:EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC"
+      },
+      "reason": "base is WSOL (wrapped), excluded by contract"
+    }
+  ],
+  "filterRecheck": [],
+  "rows": [
+    {
+      "id": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "chain": "solana",
+      "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "name": "Claudia",
+      "symbol": "CLAUDIA",
+      "url": "https://dexscreener.com/solana/62phjxdxrhottqfdz7mblsd655ffdr7yvu3qjxhjzxkp",
+      "discoveryRank": 5,
+      "volume24h": {
+        "value": 76878083.97,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 20133255.82,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 73.69,
+      "change24h": 1015000,
+      "change24hRange": null,
+      "marketCap": 69735449540,
+      "fdv": 69735449540,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 69735449540,
+        "source": {
+          "pairAddress": "62PhjxDxRhoTTQFdz7mbLsd655FFdR7yvu3qJXhjZxKP",
+          "dexId": "meteora",
+          "quoteSymbol": "MM",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-11-19T12:46:38.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [
+        {
+          "code": "quotePricingSuspect",
+          "thresholdPct": 10000,
+          "valuationPool": true,
+          "pools": [
+            "62PhjxDxRhoTTQFdz7mbLsd655FFdR7yvu3qJXhjZxKP"
+          ],
+          "change24h": [
+            1015000
+          ],
+          "quotes": [
+            {
+              "id": "solana:Ax8PSfCXxmxb8C8kYTzN5CPpTe6PyeZfFf8rrXNCjupx",
+              "symbol": "MM",
+              "quotedPools": 4,
+              "extremePools": 1
+            }
+          ]
+        }
+      ],
+      "pools": [
+        {
+          "pairAddress": "62PhjxDxRhoTTQFdz7mbLsd655FFdR7yvu3qJXhjZxKP",
+          "discoverySlug": "62phjxdxrhottqfdz7mblsd655ffdr7yvu3qjxhjzxkp",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/62phjxdxrhottqfdz7mblsd655ffdr7yvu3qjxhjzxkp",
+          "labels": [
+            "DLMM"
+          ],
+          "quote": {
+            "address": "Ax8PSfCXxmxb8C8kYTzN5CPpTe6PyeZfFf8rrXNCjupx",
+            "symbol": "MM",
+            "name": "Milk Money"
+          },
+          "volume24h": 76878083.97,
+          "liquidityUsd": 20133255.82,
+          "priceUsd": 73.69,
+          "change24h": 1015000,
+          "marketCap": 69735449540,
+          "fdv": 69735449540,
+          "pairCreatedAt": "2026-11-19T12:46:38.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://claudia.gallery/",
+            "label": "Website"
+          },
+          {
+            "url": "https://x.com/claudia_popstar",
+            "label": "Popstar"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/SolClaudia_",
+            "type": "twitter"
+          },
+          {
+            "url": "https://www.instagram.com/claudiathepopstar/",
+            "type": "instagram"
+          }
+        ]
+      },
+      "hidden": true,
+      "hiddenBy": "quotePricing",
+      "hiddenReason": "automatic: price, market cap and 24h change come from a MM-quoted pool reporting a 24h change of ±10000% or more"
+    },
+    {
+      "id": "solana:GwaFUDzWgmG3WYNP8raitkosYtBrnFKe9DRTsVMMrush",
+      "chain": "solana",
+      "address": "GwaFUDzWgmG3WYNP8raitkosYtBrnFKe9DRTsVMMrush",
+      "name": "Milk Money RUSH",
+      "symbol": "MMRUSH",
+      "url": "https://dexscreener.com/solana/hsg7bjsf5jlj5zqxwvezhk7xq1hwwhpahkp39ppsez1c",
+      "discoveryRank": 7,
+      "volume24h": {
+        "value": 25483659.07,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 14716260.47,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 7.031,
+      "change24h": -4.76,
+      "change24hRange": null,
+      "marketCap": 7031824937,
+      "fdv": 7031824937,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 7031824937,
+        "source": {
+          "pairAddress": "HSg7bJSF5jLj5ZQXWvEzhK7xq1HWwHPahKP39ppSeZ1C",
+          "dexId": "meteora",
+          "quoteSymbol": "MM",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-11-27T02:20:58.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "HSg7bJSF5jLj5ZQXWvEzhK7xq1HWwHPahKP39ppSeZ1C",
+          "discoverySlug": "hsg7bjsf5jlj5zqxwvezhk7xq1hwwhpahkp39ppsez1c",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/hsg7bjsf5jlj5zqxwvezhk7xq1hwwhpahkp39ppsez1c",
+          "labels": [
+            "DLMM"
+          ],
+          "quote": {
+            "address": "Ax8PSfCXxmxb8C8kYTzN5CPpTe6PyeZfFf8rrXNCjupx",
+            "symbol": "MM",
+            "name": "Milk Money"
+          },
+          "volume24h": 25483659.07,
+          "liquidityUsd": 14716260.47,
+          "priceUsd": 7.031,
+          "change24h": -4.76,
+          "marketCap": 7031824937,
+          "fdv": 7031824937,
+          "pairCreatedAt": "2026-11-27T02:20:58.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://milk-money.io/mmrush",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/MilkMoneyBot",
+            "type": "twitter"
+          },
+          {
+            "url": "https://t.me/milkmoneybottg",
+            "type": "telegram"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "solana:WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
+      "chain": "solana",
+      "address": "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
+      "name": "Wrapped Monero",
+      "symbol": "wXMR",
+      "url": "https://dexscreener.com/solana/3mren9vvqmzazxiul1eg6bubn7kjknivwka3tihjmqse",
+      "discoveryRank": 21,
+      "volume24h": {
+        "value": 24354276.41,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 13978103.06,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 4019449.93,
+      "change24h": -6.75,
+      "change24hRange": null,
+      "marketCap": 4714815,
+      "fdv": 4714815,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 4714815,
+        "source": {
+          "pairAddress": "3MreN9vVQMZAZXiuL1eG6BUBN7KJKnivWka3tiHJmqSe",
+          "dexId": "meteora",
+          "quoteSymbol": "MM",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-11-26T20:10:27.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "3MreN9vVQMZAZXiuL1eG6BUBN7KJKnivWka3tiHJmqSe",
+          "discoverySlug": "3mren9vvqmzazxiul1eg6bubn7kjknivwka3tihjmqse",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/3mren9vvqmzazxiul1eg6bubn7kjknivwka3tihjmqse",
+          "labels": [
+            "DLMM"
+          ],
+          "quote": {
+            "address": "Ax8PSfCXxmxb8C8kYTzN5CPpTe6PyeZfFf8rrXNCjupx",
+            "symbol": "MM",
+            "name": "Milk Money"
+          },
+          "volume24h": 24354276.41,
+          "liquidityUsd": 13978103.06,
+          "priceUsd": 4019449.93,
+          "change24h": -6.75,
+          "marketCap": 4714815,
+          "fdv": 4714815,
+          "pairCreatedAt": "2026-11-26T20:10:27.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://wxmr.io/",
+            "label": "Website"
+          }
+        ],
+        "socials": []
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "solana:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "chain": "solana",
+      "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "name": "Catecoin",
+      "symbol": "CATE",
+      "url": "https://dexscreener.com/solana/gfn3diwzjfbwhrui9kpezdx6uuvyfpom3hbtqqw57ogf",
+      "discoveryRank": 13,
+      "volume24h": {
+        "value": 13994589.85,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 9487158.22,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 169.44,
+      "change24h": -5.37,
+      "change24hRange": null,
+      "marketCap": 163376543985,
+      "fdv": 163416575609,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 163376543985,
+        "source": {
+          "pairAddress": "GFN3diwZJfBWHRui9KPEZdx6UUVYFPom3HbtqQW57oGF",
+          "dexId": "meteora",
+          "quoteSymbol": "MM",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-11-26T12:29:28.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "GFN3diwZJfBWHRui9KPEZdx6UUVYFPom3HbtqQW57oGF",
+          "discoverySlug": "gfn3diwzjfbwhrui9kpezdx6uuvyfpom3hbtqqw57ogf",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/gfn3diwzjfbwhrui9kpezdx6uuvyfpom3hbtqqw57ogf",
+          "labels": [
+            "DLMM"
+          ],
+          "quote": {
+            "address": "Ax8PSfCXxmxb8C8kYTzN5CPpTe6PyeZfFf8rrXNCjupx",
+            "symbol": "MM",
+            "name": "Milk Money"
+          },
+          "volume24h": 13994589.85,
+          "liquidityUsd": 9487158.22,
+          "priceUsd": 169.44,
+          "change24h": -5.37,
+          "marketCap": 163376543985,
+          "fdv": 163416575609,
+          "pairCreatedAt": "2026-11-26T12:29:28.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://cate.meme/",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/i/communities/2004330768022004131",
+            "type": "twitter"
+          },
+          {
+            "url": "https://t.me/catecoin_telegram",
+            "type": "telegram"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "solana:METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+      "chain": "solana",
+      "address": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+      "name": "Meteora",
+      "symbol": "MET",
+      "url": "https://dexscreener.com/solana/d8ytn2cjxode17hhh7zarvkekbnkpuk4hu31zjcenmpl",
+      "discoveryRank": 15,
+      "volume24h": {
+        "value": 6497348.27,
+        "poolsWithValue": 2,
+        "poolsTotal": 2,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 1548591.77,
+        "poolsWithValue": 2,
+        "poolsTotal": 2,
+        "partial": false
+      },
+      "price": 0.1556,
+      "change24h": -5.71,
+      "change24hRange": [
+        -5.75,
+        -5.71
+      ],
+      "marketCap": 88953992,
+      "fdv": 155636376,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 88953992,
+        "source": {
+          "pairAddress": "D8YtN2CJXodE17hhh7zARVKEKbNkPuK4hu31ZjCeNmpL",
+          "dexId": "meteora",
+          "quoteSymbol": "USDC",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2025-10-24T22:35:54.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "D8YtN2CJXodE17hhh7zARVKEKbNkPuK4hu31ZjCeNmpL",
+          "discoverySlug": "d8ytn2cjxode17hhh7zarvkekbnkpuk4hu31zjcenmpl",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/d8ytn2cjxode17hhh7zarvkekbnkpuk4hu31zjcenmpl",
+          "labels": [
+            "DLMM"
+          ],
+          "quote": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "name": "USD Coin"
+          },
+          "volume24h": 5029372.65,
+          "liquidityUsd": 1495002.04,
+          "priceUsd": 0.1556,
+          "change24h": -5.71,
+          "marketCap": 88953992,
+          "fdv": 155636376,
+          "pairCreatedAt": "2026-11-10T18:56:09.000Z"
+        },
+        {
+          "pairAddress": "GYqytuXSiX3GaPuCkLMY4jeRR3mAtyAuQqhD32d45g5y",
+          "discoverySlug": "gyqytuxsix3gapucklmy4jerr3matyauqqhd32d45g5y",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/gyqytuxsix3gapucklmy4jerr3matyauqqhd32d45g5y",
+          "labels": [
+            "DLMM"
+          ],
+          "quote": {
+            "address": "So11111111111111111111111111111111111111112",
+            "symbol": "SOL",
+            "name": "Wrapped SOL"
+          },
+          "volume24h": 1467975.62,
+          "liquidityUsd": 53589.73,
+          "priceUsd": 0.1566,
+          "change24h": -5.75,
+          "marketCap": 89559637,
+          "fdv": 156696030,
+          "pairCreatedAt": "2025-10-24T22:35:54.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://www.meteora.ag/",
+            "label": "Website"
+          },
+          {
+            "url": "https://docs.meteora.ag/",
+            "label": "Docs"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/MeteoraAG",
+            "type": "twitter"
+          },
+          {
+            "url": "https://discord.com/invite/meteora",
+            "type": "discord"
+          }
+        ]
+      },
+      "hidden": true,
+      "hiddenBy": "preference",
+      "hiddenReason": "user display preference"
+    },
+    {
+      "id": "solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "chain": "solana",
+      "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "name": "Pump",
+      "symbol": "PUMP",
+      "url": "https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd",
+      "discoveryRank": 4,
+      "volume24h": {
+        "value": 5329529.01,
+        "poolsWithValue": 3,
+        "poolsTotal": 3,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 20707381.99,
+        "poolsWithValue": 3,
+        "poolsTotal": 3,
+        "partial": false
+      },
+      "price": 0.002538,
+      "change24h": -0.82,
+      "change24hRange": [
+        -0.82,
+        4.06
+      ],
+      "marketCap": 893091800,
+      "fdv": 2082586255,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 893091800,
+        "source": {
+          "pairAddress": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+          "dexId": "pumpswap",
+          "quoteSymbol": "USDC",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2025-07-14T16:55:49.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [
+        {
+          "code": "fdvSpread",
+          "min": 2082586255,
+          "max": 2662441895
+        }
+      ],
+      "pools": [
+        {
+          "pairAddress": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+          "discoverySlug": "2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd",
+          "dexId": "pumpswap",
+          "url": "https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd",
+          "labels": [],
+          "quote": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "name": "USD Coin"
+          },
+          "volume24h": 2470081.56,
+          "liquidityUsd": 18084749.01,
+          "priceUsd": 0.002538,
+          "change24h": -0.82,
+          "marketCap": 893091800,
+          "fdv": 2082586255,
+          "pairCreatedAt": "2025-07-14T16:55:49.000Z"
+        },
+        {
+          "pairAddress": "BofA2ViUSudPBTUms2KRuG6AHNeMawjNfwqTJDgx5BKW",
+          "discoverySlug": "bofa2viusudpbtums2krug6ahnemawjnfwqtjdgx5bkw",
+          "dexId": "orca",
+          "url": "https://dexscreener.com/solana/bofa2viusudpbtums2krug6ahnemawjnfwqtjdgx5bkw",
+          "labels": [
+            "wp"
+          ],
+          "quote": {
+            "address": "So11111111111111111111111111111111111111112",
+            "symbol": "SOL",
+            "name": "Wrapped SOL"
+          },
+          "volume24h": 1708218.04,
+          "liquidityUsd": 2200056.48,
+          "priceUsd": 0.002662,
+          "change24h": 4.06,
+          "marketCap": 936865064,
+          "fdv": 2662441895,
+          "pairCreatedAt": "2025-09-15T15:34:18.000Z"
+        },
+        {
+          "pairAddress": "45ssPkUQs1ssbeDqxD2mZrMdJYAXF7GyQyhS5xDXuWC5",
+          "discoverySlug": "45sspkuqs1ssbedqxd2mzrmdjyaxf7gyqyhs5xdxuwc5",
+          "dexId": "raydium",
+          "url": "https://dexscreener.com/solana/45sspkuqs1ssbedqxd2mzrmdjyaxf7gyqyhs5xdxuwc5",
+          "labels": [
+            "CLMM"
+          ],
+          "quote": {
+            "address": "So11111111111111111111111111111111111111112",
+            "symbol": "SOL",
+            "name": "Wrapped SOL"
+          },
+          "volume24h": 1151229.41,
+          "liquidityUsd": 422576.5,
+          "priceUsd": 0.002656,
+          "change24h": 3.71,
+          "marketCap": 934842281,
+          "fdv": 2656693424,
+          "pairCreatedAt": "2025-07-14T17:12:19.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://pump.fun",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/pumpfun",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": true,
+      "hiddenBy": "preference",
+      "hiddenReason": "user display preference"
+    },
+    {
+      "id": "solana:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
+      "chain": "solana",
+      "address": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
+      "name": "swarms",
+      "symbol": "swarms",
+      "url": "https://dexscreener.com/solana/hl4kftfhzzmm7ngefszqxzj3m6cadwe7tesyuruqymmj",
+      "discoveryRank": 3,
+      "volume24h": {
+        "value": 1901666.28,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 1197538.39,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.00735,
+      "change24h": 30.47,
+      "change24hRange": null,
+      "marketCap": 7350097,
+      "fdv": 7350097,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 7350097,
+        "source": {
+          "pairAddress": "HL4KFTfhZZMm7NGefszQxzJ3M6CaDWE7TesyuRuQYmMJ",
+          "dexId": "raydium",
+          "quoteSymbol": "SOL",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2024-12-20T04:47:35.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "HL4KFTfhZZMm7NGefszQxzJ3M6CaDWE7TesyuRuQYmMJ",
+          "discoverySlug": "hl4kftfhzzmm7ngefszqxzj3m6cadwe7tesyuruqymmj",
+          "dexId": "raydium",
+          "url": "https://dexscreener.com/solana/hl4kftfhzzmm7ngefszqxzj3m6cadwe7tesyuruqymmj",
+          "labels": [],
+          "quote": {
+            "address": "So11111111111111111111111111111111111111112",
+            "symbol": "SOL",
+            "name": "Wrapped SOL"
+          },
+          "volume24h": 1901666.28,
+          "liquidityUsd": 1197538.39,
+          "priceUsd": 0.00735,
+          "change24h": 30.47,
+          "marketCap": 7350097,
+          "fdv": 7350097,
+          "pairCreatedAt": "2024-12-20T04:47:35.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://docs.swarms.world/en/latest/",
+            "label": "Docs"
+          },
+          {
+            "url": "http://swarms.ai/",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/KyeGomezB",
+            "type": "twitter"
+          },
+          {
+            "url": "https://t.me/+oDYg_YAsTxJiYTYx",
+            "type": "telegram"
+          },
+          {
+            "url": "https://discord.gg/EamjgSaEQf",
+            "type": "discord"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "solana:4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "chain": "solana",
+      "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "name": "Raydium",
+      "symbol": "RAY",
+      "url": "https://dexscreener.com/solana/2axxcn6on9bbt5owwmth53c7qhuxvhleu718kqt8rvy2",
+      "discoveryRank": 8,
+      "volume24h": {
+        "value": 1563641.42,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 1402908.81,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 1.31,
+      "change24h": 3.72,
+      "change24hRange": null,
+      "marketCap": 355579868,
+      "fdv": 731011864,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 355579868,
+        "source": {
+          "pairAddress": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+          "dexId": "raydium",
+          "quoteSymbol": "SOL",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2024-08-15T05:21:36.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+          "discoverySlug": "2axxcn6on9bbt5owwmth53c7qhuxvhleu718kqt8rvy2",
+          "dexId": "raydium",
+          "url": "https://dexscreener.com/solana/2axxcn6on9bbt5owwmth53c7qhuxvhleu718kqt8rvy2",
+          "labels": [
+            "CLMM"
+          ],
+          "quote": {
+            "address": "So11111111111111111111111111111111111111112",
+            "symbol": "SOL",
+            "name": "Wrapped SOL"
+          },
+          "volume24h": 1563641.42,
+          "liquidityUsd": 1402908.81,
+          "priceUsd": 1.31,
+          "change24h": 3.72,
+          "marketCap": 355579868,
+          "fdv": 731011864,
+          "pairCreatedAt": "2024-08-15T05:21:36.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [],
+        "socials": [
+          {
+            "url": "https://x.com/raydiumprotocol",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": true,
+      "hiddenBy": "preference",
+      "hiddenReason": "user display preference"
+    },
+    {
+      "id": "solana:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+      "chain": "solana",
+      "address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+      "name": "The Bruhvengers",
+      "symbol": "BRUH",
+      "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
+      "discoveryRank": 1,
+      "volume24h": {
+        "value": 1540074.65,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 359026.65,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.01935,
+      "change24h": 83.93,
+      "change24hRange": null,
+      "marketCap": 19161913,
+      "fdv": 19161913,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 19161913,
+        "source": {
+          "pairAddress": "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv",
+          "dexId": "pumpswap",
+          "quoteSymbol": "SOL",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-11-07T04:30:43.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv",
+          "discoverySlug": "ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
+          "dexId": "pumpswap",
+          "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
+          "labels": [],
+          "quote": {
+            "address": "So11111111111111111111111111111111111111112",
+            "symbol": "SOL",
+            "name": "Wrapped SOL"
+          },
+          "volume24h": 1540074.65,
+          "liquidityUsd": 359026.65,
+          "priceUsd": 0.01935,
+          "change24h": 83.93,
+          "marketCap": 19161913,
+          "fdv": 19161913,
+          "pairCreatedAt": "2026-11-07T04:30:43.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://bruhvengers.fun/",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/bruhvengersfun",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "solana:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+      "chain": "solana",
+      "address": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+      "name": "Moonbirds",
+      "symbol": "BIRB",
+      "url": "https://dexscreener.com/solana/guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1",
+      "discoveryRank": 11,
+      "volume24h": {
+        "value": 1490754.59,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 1473394.4,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.05381,
+      "change24h": 5.9,
+      "change24hRange": null,
+      "marketCap": 15337974,
+      "fdv": 53817454,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 15337974,
+        "source": {
+          "pairAddress": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
+          "dexId": "raydium",
+          "quoteSymbol": "USDC",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-01-28T10:52:45.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
+          "discoverySlug": "guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1",
+          "dexId": "raydium",
+          "url": "https://dexscreener.com/solana/guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1",
+          "labels": [
+            "CLMM"
+          ],
+          "quote": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "name": "USD Coin"
+          },
+          "volume24h": 1490754.59,
+          "liquidityUsd": 1473394.4,
+          "priceUsd": 0.05381,
+          "change24h": 5.9,
+          "marketCap": 15337974,
+          "fdv": 53817454,
+          "pairCreatedAt": "2026-01-28T10:52:45.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://moonbirds.com/",
+            "label": "Website "
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/moonbirds",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "solana:8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+      "chain": "solana",
+      "address": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+      "name": "Wojak ",
+      "symbol": "WOJAK",
+      "url": "https://dexscreener.com/solana/fdry5i5kuadz1ik8gps26qjj9rw9mpufxmeggc2hnsp7",
+      "discoveryRank": 2,
+      "volume24h": {
+        "value": 1440921.48,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 233704.07,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.001264,
+      "change24h": 36.54,
+      "change24hRange": null,
+      "marketCap": 1264192,
+      "fdv": 1264192,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 1264192,
+        "source": {
+          "pairAddress": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
+          "dexId": "pumpswap",
+          "quoteSymbol": "SOL",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2025-11-03T20:41:29.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
+          "discoverySlug": "fdry5i5kuadz1ik8gps26qjj9rw9mpufxmeggc2hnsp7",
+          "dexId": "pumpswap",
+          "url": "https://dexscreener.com/solana/fdry5i5kuadz1ik8gps26qjj9rw9mpufxmeggc2hnsp7",
+          "labels": [],
+          "quote": {
+            "address": "So11111111111111111111111111111111111111112",
+            "symbol": "SOL",
+            "name": "Wrapped SOL"
+          },
+          "volume24h": 1440921.48,
+          "liquidityUsd": 233704.07,
+          "priceUsd": 0.001264,
+          "change24h": 36.54,
+          "marketCap": 1264192,
+          "fdv": 1264192,
+          "pairCreatedAt": "2025-11-03T20:41:29.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://wojak.fun/",
+            "label": "Website"
+          },
+          {
+            "url": "https://knowyourmeme.com/memes/wojak",
+            "label": "Docs"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/wojakonx",
+            "type": "twitter"
+          },
+          {
+            "url": "https://t.me/Wojak8J69",
+            "type": "telegram"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "solana:7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu",
+      "chain": "solana",
+      "address": "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu",
+      "name": "Geodnet Token",
+      "symbol": "GEOD",
+      "url": "https://dexscreener.com/solana/bkx9rshodjgku7pbhiksv3dprdlm3kwgodsfgn9cgj5d",
+      "discoveryRank": 14,
+      "volume24h": {
+        "value": 1431119.97,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 306453.74,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.2057,
+      "change24h": 10.14,
+      "change24hRange": null,
+      "marketCap": 155033602,
+      "fdv": 3859635,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 155033602,
+        "source": {
+          "pairAddress": "BkX9RSHoDJGkU7pbHiksv3DprdLM3KWGoDSfGN9cGJ5d",
+          "dexId": "raydium",
+          "quoteSymbol": "USDC",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2024-10-15T13:46:54.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [
+        {
+          "code": "mcapExceedsFdv",
+          "ratio": 40.17
+        }
+      ],
+      "pools": [
+        {
+          "pairAddress": "BkX9RSHoDJGkU7pbHiksv3DprdLM3KWGoDSfGN9cGJ5d",
+          "discoverySlug": "bkx9rshodjgku7pbhiksv3dprdlm3kwgodsfgn9cgj5d",
+          "dexId": "raydium",
+          "url": "https://dexscreener.com/solana/bkx9rshodjgku7pbhiksv3dprdlm3kwgodsfgn9cgj5d",
+          "labels": [
+            "CLMM"
+          ],
+          "quote": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "name": "USD Coin"
+          },
+          "volume24h": 1431119.97,
+          "liquidityUsd": 306453.74,
+          "priceUsd": 0.2057,
+          "change24h": 10.14,
+          "marketCap": 155033602,
+          "fdv": 3859635,
+          "pairCreatedAt": "2024-10-15T13:46:54.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://geodnet.com/",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/GEODNET",
+            "type": "twitter"
+          },
+          {
+            "url": "https://t.me/geodnet",
+            "type": "telegram"
+          },
+          {
+            "url": "https://discord.com/invite/geodnet",
+            "type": "discord"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "solana:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+      "chain": "solana",
+      "address": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+      "name": "PumpChan",
+      "symbol": "PUMPCHAN",
+      "url": "https://dexscreener.com/solana/ddcyemq9bkyqtc93djkwah6vamkcjvsocuvgv29q7teb",
+      "discoveryRank": 18,
+      "volume24h": {
+        "value": 1417021.1,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 415544.55,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.02821,
+      "change24h": 261,
+      "change24hRange": null,
+      "marketCap": 28205440,
+      "fdv": 28205440,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 28205440,
+        "source": {
+          "pairAddress": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
+          "dexId": "pumpswap",
+          "quoteSymbol": "SOL",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-11-26T01:31:10.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
+          "discoverySlug": "ddcyemq9bkyqtc93djkwah6vamkcjvsocuvgv29q7teb",
+          "dexId": "pumpswap",
+          "url": "https://dexscreener.com/solana/ddcyemq9bkyqtc93djkwah6vamkcjvsocuvgv29q7teb",
+          "labels": [],
+          "quote": {
+            "address": "So11111111111111111111111111111111111111112",
+            "symbol": "SOL",
+            "name": "Wrapped SOL"
+          },
+          "volume24h": 1417021.1,
+          "liquidityUsd": 415544.55,
+          "priceUsd": 0.02821,
+          "change24h": 261,
+          "marketCap": 28205440,
+          "fdv": 28205440,
+          "pairCreatedAt": "2026-11-26T01:31:10.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://www.thepumpchan.lol",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/PumpChanMeme",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "solana:6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "chain": "solana",
+      "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "name": "OFFICIAL TRUMP",
+      "symbol": "TRUMP",
+      "url": "https://dexscreener.com/solana/3c5ye97hadpdxzehyq9cis8axr9anyrusczkze1ndbw9",
+      "discoveryRank": 12,
+      "volume24h": {
+        "value": 1307285.66,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 3268541.48,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.709,
+      "change24h": -4.2,
+      "change24hRange": null,
+      "marketCap": 208369088,
+      "fdv": 709056356,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 208369088,
+        "source": {
+          "pairAddress": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+          "dexId": "meteora",
+          "quoteSymbol": "USDC",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2025-01-18T09:11:03.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+          "discoverySlug": "3c5ye97hadpdxzehyq9cis8axr9anyrusczkze1ndbw9",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/3c5ye97hadpdxzehyq9cis8axr9anyrusczkze1ndbw9",
+          "labels": [
+            "DLMM"
+          ],
+          "quote": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "name": "USD Coin"
+          },
+          "volume24h": 1307285.66,
+          "liquidityUsd": 3268541.48,
+          "priceUsd": 0.709,
+          "change24h": -4.2,
+          "marketCap": 208369088,
+          "fdv": 709056356,
+          "pairCreatedAt": "2025-01-18T09:11:03.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://x.com/realDonaldTrump/status/1880446012168249386",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/GetTrumpMemes",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": true,
+      "hiddenBy": "preference",
+      "hiddenReason": "user display preference"
+    },
+    {
+      "id": "solana:KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "chain": "solana",
+      "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "name": "Kamino",
+      "symbol": "KMNO",
+      "url": "https://dexscreener.com/solana/3ndjn1njvukgrjbc1hhvper6kwtzkhdydrpycjyx3cxk",
+      "discoveryRank": 10,
+      "volume24h": {
+        "value": 1181589.67,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 1396796.23,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.02292,
+      "change24h": 1.87,
+      "change24hRange": null,
+      "marketCap": 139958273,
+      "fdv": 229259267,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 139958273,
+        "source": {
+          "pairAddress": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+          "dexId": "orca",
+          "quoteSymbol": "USDC",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2024-10-10T10:16:55.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+          "discoverySlug": "3ndjn1njvukgrjbc1hhvper6kwtzkhdydrpycjyx3cxk",
+          "dexId": "orca",
+          "url": "https://dexscreener.com/solana/3ndjn1njvukgrjbc1hhvper6kwtzkhdydrpycjyx3cxk",
+          "labels": [
+            "wp"
+          ],
+          "quote": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "name": "USD Coin"
+          },
+          "volume24h": 1181589.67,
+          "liquidityUsd": 1396796.23,
+          "priceUsd": 0.02292,
+          "change24h": 1.87,
+          "marketCap": 139958273,
+          "fdv": 229259267,
+          "pairCreatedAt": "2024-10-10T10:16:55.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [],
+        "socials": [
+          {
+            "url": "https://x.com/KaminoFinance",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": true,
+      "hiddenBy": "preference",
+      "hiddenReason": "user display preference"
+    },
+    {
+      "id": "solana:JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "chain": "solana",
+      "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "url": "https://dexscreener.com/solana/c8gr6auuq9hedsyjzoepncdjpojpzwqg5mtqbeounnwg",
+      "discoveryRank": 19,
+      "volume24h": {
+        "value": 1141595.86,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 1656447.48,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.2476,
+      "change24h": 5.34,
+      "change24hRange": null,
+      "marketCap": 821899771,
+      "fdv": 1733245187,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 821899771,
+        "source": {
+          "pairAddress": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+          "dexId": "meteora",
+          "quoteSymbol": "SOL",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2024-01-31T14:59:53.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+          "discoverySlug": "c8gr6auuq9hedsyjzoepncdjpojpzwqg5mtqbeounnwg",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/c8gr6auuq9hedsyjzoepncdjpojpzwqg5mtqbeounnwg",
+          "labels": [
+            "DLMM"
+          ],
+          "quote": {
+            "address": "So11111111111111111111111111111111111111112",
+            "symbol": "SOL",
+            "name": "Wrapped SOL"
+          },
+          "volume24h": 1141595.86,
+          "liquidityUsd": 1656447.48,
+          "priceUsd": 0.2476,
+          "change24h": 5.34,
+          "marketCap": 821899771,
+          "fdv": 1733245187,
+          "pairCreatedAt": "2024-01-31T14:59:53.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://jup.ag",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://twitter.com/JupiterExchange",
+            "type": "twitter"
+          },
+          {
+            "url": "https://discord.gg/jup",
+            "type": "discord"
+          }
+        ]
+      },
+      "hidden": true,
+      "hiddenBy": "preference",
+      "hiddenReason": "user display preference"
+    }
+  ],
+  "compatibilityKey": "4af947c15a9f098b"
+}

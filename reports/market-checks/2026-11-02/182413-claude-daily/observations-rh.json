@@ -1,0 +1,1217 @@
+{
+  "schemaVersion": 1,
+  "scope": "rh",
+  "chain": "robinhood",
+  "runId": "2026-11-02T182413-claude-daily",
+  "producer": "claude-local",
+  "discoveryUrl": "https://dexscreener.com/robinhood?rankBy=trendingScoreH6&order=desc&minMarketCap=1000000&minAge=72&min24HVol=250000&profile=1",
+  "filters": {
+    "rankBy": "trendingScoreH6",
+    "minMarketCapUsd": 1000000,
+    "minPoolAgeHours": 72,
+    "minPool24hVolumeUsd": 250000,
+    "profileRequired": true
+  },
+  "discoveryAt": "2026-11-02T14:25:14.309Z",
+  "discoveryStatus": "ok",
+  "metrics": {
+    "window": {
+      "from": "2026-11-02T14:25:42.521Z",
+      "to": "2026-11-02T14:25:42.521Z"
+    },
+    "requests": 1,
+    "failedRequests": []
+  },
+  "marketStatus": "complete",
+  "counts": {
+    "discoveredPools": 19,
+    "resolvedPools": 19,
+    "unresolvedPools": 0,
+    "unexpectedPools": 0,
+    "excludedPools": 0,
+    "tokens": 12,
+    "hiddenTokens": 2,
+    "autoHiddenTokens": 0,
+    "autoHidden": {
+      "quotePricing": 0,
+      "volumeToLiquidity": 0
+    },
+    "displayedTokens": 10
+  },
+  "unresolvedPools": [],
+  "unexpectedPools": [],
+  "excludedPools": [],
+  "filterRecheck": [],
+  "rows": [
+    {
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "chain": "robinhood",
+      "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+      "name": "Pons",
+      "symbol": "PONS",
+      "url": "https://dexscreener.com/robinhood/0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269",
+      "discoveryRank": 5,
+      "volume24h": {
+        "value": 5640914.37,
+        "poolsWithValue": 6,
+        "poolsTotal": 6,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 5269725.03,
+        "poolsWithValue": 6,
+        "poolsTotal": 6,
+        "partial": false
+      },
+      "price": 0.2346,
+      "change24h": -2.21,
+      "change24hRange": [
+        -2.8,
+        -2.16
+      ],
+      "marketCap": 157509920,
+      "fdv": 157473970,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 157509920,
+        "source": {
+          "pairAddress": "0xf2A0bE59AB76b96f957bd5E5b967F2B75e8dB269",
+          "dexId": "ramses",
+          "quoteSymbol": "USDG",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-07-15T22:31:12.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0xf2A0bE59AB76b96f957bd5E5b967F2B75e8dB269",
+          "discoverySlug": "0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269",
+          "dexId": "ramses",
+          "url": "https://dexscreener.com/robinhood/0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269",
+          "labels": [
+            "v3"
+          ],
+          "quote": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "symbol": "USDG",
+            "name": "Global Dollar"
+          },
+          "volume24h": 2780192.59,
+          "liquidityUsd": 1806472.77,
+          "priceUsd": 0.2346,
+          "change24h": -2.21,
+          "marketCap": 157509920,
+          "fdv": 157473970,
+          "pairCreatedAt": "2026-08-11T03:34:02.000Z"
+        },
+        {
+          "pairAddress": "0xEd50bDeeA8aDC232f159486192a4157281D722ff",
+          "discoverySlug": "0xed50bdeea8adc232f159486192a4157281d722ff",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xed50bdeea8adc232f159486192a4157281d722ff",
+          "labels": [
+            "v3"
+          ],
+          "quote": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "symbol": "WETH",
+            "name": "WETH"
+          },
+          "volume24h": 421521.41,
+          "liquidityUsd": 1320556.91,
+          "priceUsd": 0.2346,
+          "change24h": -2.34,
+          "marketCap": 157505221,
+          "fdv": 157469272,
+          "pairCreatedAt": "2026-07-16T15:39:37.000Z"
+        },
+        {
+          "pairAddress": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+          "discoverySlug": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "symbol": "USDG",
+            "name": "Global Dollar"
+          },
+          "volume24h": 375002.58,
+          "liquidityUsd": 1057132.96,
+          "priceUsd": 0.2349,
+          "change24h": -2.28,
+          "marketCap": 157706181,
+          "fdv": 157670495,
+          "pairCreatedAt": "2026-07-18T01:42:13.000Z"
+        },
+        {
+          "pairAddress": "0x486435a1f76cd58193f854c6e6213cd05fd58d637865d02065ff558b387fa6ea",
+          "discoverySlug": "0x486435a1f76cd58193f854c6e6213cd05fd58d637865d02065ff558b387fa6ea",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x486435a1f76cd58193f854c6e6213cd05fd58d637865d02065ff558b387fa6ea",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "symbol": "USDG",
+            "name": "Global Dollar"
+          },
+          "volume24h": 329356.71,
+          "liquidityUsd": 621093.95,
+          "priceUsd": 0.2347,
+          "change24h": -2.8,
+          "marketCap": 157616602,
+          "fdv": 157580937,
+          "pairCreatedAt": "2026-09-08T13:29:28.000Z"
+        },
+        {
+          "pairAddress": "0x51B6Ca77DEaE9f17c1D89EdFb301AE50053C57A5",
+          "discoverySlug": "0x51b6ca77deae9f17c1d89edfb301ae50053c57a5",
+          "dexId": "ramses",
+          "url": "https://dexscreener.com/robinhood/0x51b6ca77deae9f17c1d89edfb301ae50053c57a5",
+          "labels": [
+            "v3"
+          ],
+          "quote": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "symbol": "WETH",
+            "name": "WETH"
+          },
+          "volume24h": 1322080.69,
+          "liquidityUsd": 451644.79,
+          "priceUsd": 0.2347,
+          "change24h": -2.16,
+          "marketCap": 157579619,
+          "fdv": 157543654,
+          "pairCreatedAt": "2026-08-06T21:01:23.000Z"
+        },
+        {
+          "pairAddress": "0x8018Ee3ad3c0321bE0e69536733CD28e29564dD4",
+          "discoverySlug": "0x8018ee3ad3c0321be0e69536733cd28e29564dd4",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x8018ee3ad3c0321be0e69536733cd28e29564dd4",
+          "labels": [
+            "v2"
+          ],
+          "quote": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "symbol": "WETH",
+            "name": "WETH"
+          },
+          "volume24h": 412760.39,
+          "liquidityUsd": 12823.65,
+          "priceUsd": 0.2346,
+          "change24h": -2.25,
+          "marketCap": 157530145,
+          "fdv": 157494191,
+          "pairCreatedAt": "2026-07-15T22:31:12.000Z"
+        }
+      ],
+      "alsoQuotedIn": [
+        {
+          "pairAddress": "0x230bc4a0fb5fb7ab27f6e72350dfa3f2489b0cdbaf34f0189d68672086ccb919",
+          "baseId": "robinhood:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+          "baseSymbol": "AI",
+          "volume24h": 361932.6,
+          "liquidityUsd": 548974.69,
+          "baseExcluded": false
+        }
+      ],
+      "info": {
+        "websites": [
+          {
+            "url": "https://ponsfamily.com/launchpad",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/ponsdotfamily",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "chain": "robinhood",
+      "address": "0x020bfC650A365f8BB26819deAAbF3E21291018b4",
+      "name": "Cash Cat",
+      "symbol": "CASHCAT",
+      "url": "https://dexscreener.com/robinhood/0xd42a491087a15e5afd51feb3606066cc152d2b09",
+      "discoveryRank": 4,
+      "volume24h": {
+        "value": 3490618.09,
+        "poolsWithValue": 2,
+        "poolsTotal": 2,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 1932226.63,
+        "poolsWithValue": 2,
+        "poolsTotal": 2,
+        "partial": false
+      },
+      "price": 0.1022,
+      "change24h": 5.7,
+      "change24hRange": [
+        5.66,
+        5.7
+      ],
+      "marketCap": 101006933,
+      "fdv": 101006933,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 101006933,
+        "source": {
+          "pairAddress": "0xd42A491087a15E5afd51FEb3606066Cc152d2b09",
+          "dexId": "uniswap",
+          "quoteSymbol": "WETH",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-07-01T19:38:42.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0xd42A491087a15E5afd51FEb3606066Cc152d2b09",
+          "discoverySlug": "0xd42a491087a15e5afd51feb3606066cc152d2b09",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xd42a491087a15e5afd51feb3606066cc152d2b09",
+          "labels": [
+            "v3"
+          ],
+          "quote": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "symbol": "WETH",
+            "name": "WETH"
+          },
+          "volume24h": 2646579.2,
+          "liquidityUsd": 1527990.26,
+          "priceUsd": 0.1022,
+          "change24h": 5.7,
+          "marketCap": 101006933,
+          "fdv": 101006933,
+          "pairCreatedAt": "2026-07-01T19:38:42.000Z"
+        },
+        {
+          "pairAddress": "0xa92a3df27a00a276183ff7265fd8affa11df1fe8bb23ddfaf13f6c879a3f818b",
+          "discoverySlug": "0xa92a3df27a00a276183ff7265fd8affa11df1fe8bb23ddfaf13f6c879a3f818b",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xa92a3df27a00a276183ff7265fd8affa11df1fe8bb23ddfaf13f6c879a3f818b",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "symbol": "USDG",
+            "name": "Global Dollar"
+          },
+          "volume24h": 844038.89,
+          "liquidityUsd": 404236.37,
+          "priceUsd": 0.1022,
+          "change24h": 5.66,
+          "marketCap": 100958907,
+          "fdv": 100958907,
+          "pairCreatedAt": "2026-07-15T13:39:15.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://cashcat.cc/",
+            "label": "Website"
+          },
+          {
+            "url": "https://letscash.fun/",
+            "label": "Letscash"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/cashcat_token",
+            "type": "twitter"
+          },
+          {
+            "url": "https://t.me/cashcat_robinhood",
+            "type": "telegram"
+          },
+          {
+            "url": "https://www.reddit.com/r/cashcattoken/s/L8GOOuy9Ch",
+            "type": "reddit"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "robinhood:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+      "chain": "robinhood",
+      "address": "0x2E8c31162b855A2ffa90F6F8634643Ad6F111e18",
+      "name": "Artificial Inu",
+      "symbol": "AI",
+      "url": "https://dexscreener.com/robinhood/0x230bc4a0fb5fb7ab27f6e72350dfa3f2489b0cdbaf34f0189d68672086ccb919",
+      "discoveryRank": 11,
+      "volume24h": {
+        "value": 825976.13,
+        "poolsWithValue": 2,
+        "poolsTotal": 2,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 958430.95,
+        "poolsWithValue": 2,
+        "poolsTotal": 2,
+        "partial": false
+      },
+      "price": 0.06275,
+      "change24h": 0.25,
+      "change24hRange": [
+        0.25,
+        0.68
+      ],
+      "marketCap": 62055964,
+      "fdv": 62055964,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 62055964,
+        "source": {
+          "pairAddress": "0x230bc4a0fb5fb7ab27f6e72350dfa3f2489b0cdbaf34f0189d68672086ccb919",
+          "dexId": "uniswap",
+          "quoteSymbol": "PONS",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-09-04T01:58:39.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0x230bc4a0fb5fb7ab27f6e72350dfa3f2489b0cdbaf34f0189d68672086ccb919",
+          "discoverySlug": "0x230bc4a0fb5fb7ab27f6e72350dfa3f2489b0cdbaf34f0189d68672086ccb919",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x230bc4a0fb5fb7ab27f6e72350dfa3f2489b0cdbaf34f0189d68672086ccb919",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+            "symbol": "PONS",
+            "name": "Pons"
+          },
+          "volume24h": 361932.6,
+          "liquidityUsd": 548974.69,
+          "priceUsd": 0.06275,
+          "change24h": 0.25,
+          "marketCap": 62055964,
+          "fdv": 62055964,
+          "pairCreatedAt": "2026-09-04T01:58:39.000Z"
+        },
+        {
+          "pairAddress": "0x592e3fb7ea947506b36481025abc15baada8e1839a50fded46ecf08b3182fa96",
+          "discoverySlug": "0x592e3fb7ea947506b36481025abc15baada8e1839a50fded46ecf08b3182fa96",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x592e3fb7ea947506b36481025abc15baada8e1839a50fded46ecf08b3182fa96",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "symbol": "USDG",
+            "name": "Global Dollar"
+          },
+          "volume24h": 464043.53,
+          "liquidityUsd": 409456.26,
+          "priceUsd": 0.06297,
+          "change24h": 0.68,
+          "marketCap": 62274176,
+          "fdv": 62274176,
+          "pairCreatedAt": "2026-09-18T20:11:54.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://artificialinu.com/",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/artificiallyinu",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "robinhood:0xacc8de336f5d2366fa7334383d8fab73499f582a",
+      "chain": "robinhood",
+      "address": "0xaCC8De336F5D2366FA7334383D8FaB73499F582A",
+      "name": "Forever",
+      "symbol": "FOREVER",
+      "url": "https://dexscreener.com/robinhood/0x5132006c8312109dfbde5fd6364aba8c52bdfb99c75f93e820c599ce5cf2edb0",
+      "discoveryRank": 3,
+      "volume24h": {
+        "value": 667359.46,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 622566.84,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.005514,
+      "change24h": -2.91,
+      "change24hRange": null,
+      "marketCap": 3678296,
+      "fdv": 4962929,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 3678296,
+        "source": {
+          "pairAddress": "0x5132006c8312109dfbde5fd6364aba8c52bdfb99c75f93e820c599ce5cf2edb0",
+          "dexId": "uniswap",
+          "quoteSymbol": "ETH",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-10-29T14:00:17.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0x5132006c8312109dfbde5fd6364aba8c52bdfb99c75f93e820c599ce5cf2edb0",
+          "discoverySlug": "0x5132006c8312109dfbde5fd6364aba8c52bdfb99c75f93e820c599ce5cf2edb0",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x5132006c8312109dfbde5fd6364aba8c52bdfb99c75f93e820c599ce5cf2edb0",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x0000000000000000000000000000000000000000",
+            "symbol": "ETH",
+            "name": "Ether"
+          },
+          "volume24h": 667359.46,
+          "liquidityUsd": 622566.84,
+          "priceUsd": 0.005514,
+          "change24h": -2.91,
+          "marketCap": 3678296,
+          "fdv": 4962929,
+          "pairCreatedAt": "2026-10-29T14:00:17.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://enterforever.com/",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/forevercultfund",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "robinhood:0x75d874378ae31b33ab9e7a40b4dca96134221111",
+      "chain": "robinhood",
+      "address": "0x75d874378AE31b33Ab9e7a40B4dCA96134221111",
+      "name": "LOBIN",
+      "symbol": "LOBIN",
+      "url": "https://dexscreener.com/robinhood/0xf1289106ef25c46c4c2c0d7c87f7f506723650f5629ea17ad27c20f896029667",
+      "discoveryRank": 1,
+      "volume24h": {
+        "value": 661493.19,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 310545.74,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.001885,
+      "change24h": 84.44,
+      "change24hRange": null,
+      "marketCap": 1881185,
+      "fdv": 1881185,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 1881185,
+        "source": {
+          "pairAddress": "0xf1289106ef25c46c4c2c0d7c87f7f506723650f5629ea17ad27c20f896029667",
+          "dexId": "uniswap",
+          "quoteSymbol": "ETH",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-10-28T19:28:33.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0xf1289106ef25c46c4c2c0d7c87f7f506723650f5629ea17ad27c20f896029667",
+          "discoverySlug": "0xf1289106ef25c46c4c2c0d7c87f7f506723650f5629ea17ad27c20f896029667",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xf1289106ef25c46c4c2c0d7c87f7f506723650f5629ea17ad27c20f896029667",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x0000000000000000000000000000000000000000",
+            "symbol": "ETH",
+            "name": "Ether"
+          },
+          "volume24h": 661493.19,
+          "liquidityUsd": 310545.74,
+          "priceUsd": 0.001885,
+          "change24h": 84.44,
+          "marketCap": 1881185,
+          "fdv": 1881185,
+          "pairCreatedAt": "2026-10-28T19:28:33.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://www.lobincoin.com/",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/lobincoin",
+            "type": "twitter"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "robinhood:0xc9675fe679c7d4e1b94416f66d61c96127eb964a",
+      "chain": "robinhood",
+      "address": "0xC9675fe679C7d4e1b94416F66D61c96127eb964a",
+      "name": "Giga Tenev",
+      "symbol": "GIGATENEV",
+      "url": "https://dexscreener.com/robinhood/0xe96c99be1ffcc204714ebce32870ab12b8b362308fa50b9352c03b2486a5d448",
+      "discoveryRank": 7,
+      "volume24h": {
+        "value": 597552.12,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 81949.42,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.001226,
+      "change24h": -6.56,
+      "change24hRange": null,
+      "marketCap": 1226680,
+      "fdv": 1226680,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 1226680,
+        "source": {
+          "pairAddress": "0xe96c99be1ffcc204714ebce32870ab12b8b362308fa50b9352c03b2486a5d448",
+          "dexId": "uniswap",
+          "quoteSymbol": "ETH",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-10-09T18:01:40.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0xe96c99be1ffcc204714ebce32870ab12b8b362308fa50b9352c03b2486a5d448",
+          "discoverySlug": "0xe96c99be1ffcc204714ebce32870ab12b8b362308fa50b9352c03b2486a5d448",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xe96c99be1ffcc204714ebce32870ab12b8b362308fa50b9352c03b2486a5d448",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x0000000000000000000000000000000000000000",
+            "symbol": "ETH",
+            "name": "Ether"
+          },
+          "volume24h": 597552.12,
+          "liquidityUsd": 81949.42,
+          "priceUsd": 0.001226,
+          "change24h": -6.56,
+          "marketCap": 1226680,
+          "fdv": 1226680,
+          "pairCreatedAt": "2026-10-09T18:01:40.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://gigatenev.com",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/GigaTenevRH",
+            "type": "twitter"
+          },
+          {
+            "url": "https://t.me/GigaTenev",
+            "type": "telegram"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "robinhood:0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5",
+      "chain": "robinhood",
+      "address": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
+      "name": "Circle Internet Group • Robinhood Token",
+      "symbol": "CRCL",
+      "url": "https://dexscreener.com/robinhood/0x654e4143e82a5824445ade0824351c2a9acd95a8",
+      "discoveryRank": 16,
+      "volume24h": {
+        "value": 568404.68,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 2705866.28,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 72.2,
+      "change24h": -0.91,
+      "change24hRange": null,
+      "marketCap": 10571181,
+      "fdv": 10571181,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 10571181,
+        "source": {
+          "pairAddress": "0x654E4143e82a5824445Ade0824351C2A9ACD95a8",
+          "dexId": "uniswap",
+          "quoteSymbol": "USDG",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-08-14T17:09:39.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0x654E4143e82a5824445Ade0824351C2A9ACD95a8",
+          "discoverySlug": "0x654e4143e82a5824445ade0824351c2a9acd95a8",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x654e4143e82a5824445ade0824351c2a9acd95a8",
+          "labels": [
+            "v3"
+          ],
+          "quote": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "symbol": "USDG",
+            "name": "Global Dollar"
+          },
+          "volume24h": 568404.68,
+          "liquidityUsd": 2705866.28,
+          "priceUsd": 72.2,
+          "change24h": -0.91,
+          "marketCap": 10571181,
+          "fdv": 10571181,
+          "pairCreatedAt": "2026-08-14T17:09:39.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://crcl.onthechain.lol/",
+            "label": "Website"
+          }
+        ],
+        "socials": []
+      },
+      "hidden": true,
+      "hiddenBy": "preference",
+      "hiddenReason": "user display preference"
+    },
+    {
+      "id": "robinhood:0x51250b135174ca09450ec01c4aff73cf69dbb590",
+      "chain": "robinhood",
+      "address": "0x51250B135174Ca09450EC01c4afF73CF69DBb590",
+      "name": "NovaAI",
+      "symbol": "NOVAAI",
+      "url": "https://dexscreener.com/robinhood/0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c",
+      "discoveryRank": 14,
+      "volume24h": {
+        "value": 536657.22,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 2114774.36,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.5707,
+      "change24h": -4.62,
+      "change24hRange": null,
+      "marketCap": 496009969,
+      "fdv": 496009969,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 496009969,
+        "source": {
+          "pairAddress": "0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c",
+          "dexId": "uniswap",
+          "quoteSymbol": "ETH",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-08-19T00:44:17.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c",
+          "discoverySlug": "0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x0000000000000000000000000000000000000000",
+            "symbol": "ETH",
+            "name": "Ether"
+          },
+          "volume24h": 536657.22,
+          "liquidityUsd": 2114774.36,
+          "priceUsd": 0.5707,
+          "change24h": -4.62,
+          "marketCap": 496009969,
+          "fdv": 496009969,
+          "pairCreatedAt": "2026-08-19T00:44:17.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://www.novaai-robinhood.com/",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/NOVAAI_77",
+            "type": "twitter"
+          },
+          {
+            "url": "https://t.me/NOVAAI99",
+            "type": "telegram"
+          },
+          {
+            "url": "https://www.tiktok.com/@novaai_99",
+            "type": "tiktok"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "robinhood:0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31",
+      "chain": "robinhood",
+      "address": "0xc6911796042b15d7Fa4F6CDe69e245DdCd3d9c31",
+      "name": "Virtuals Protocol",
+      "symbol": "VIRTUAL",
+      "url": "https://dexscreener.com/robinhood/0x9cc8c4f6118419a27f113723f1dea646685be55f",
+      "discoveryRank": 13,
+      "volume24h": {
+        "value": 428551.99,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 306121.82,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.5848,
+      "change24h": -2.2,
+      "change24hRange": null,
+      "marketCap": 385079840,
+      "fdv": 4291311,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 385079840,
+        "source": {
+          "pairAddress": "0x9cc8c4F6118419A27f113723F1DeA646685Be55F",
+          "dexId": "uniswap",
+          "quoteSymbol": "WETH",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-07-04T08:50:36.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [
+        {
+          "code": "mcapExceedsFdv",
+          "ratio": 89.73
+        }
+      ],
+      "pools": [
+        {
+          "pairAddress": "0x9cc8c4F6118419A27f113723F1DeA646685Be55F",
+          "discoverySlug": "0x9cc8c4f6118419a27f113723f1dea646685be55f",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x9cc8c4f6118419a27f113723f1dea646685be55f",
+          "labels": [
+            "v3"
+          ],
+          "quote": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "symbol": "WETH",
+            "name": "WETH"
+          },
+          "volume24h": 428551.99,
+          "liquidityUsd": 306121.82,
+          "priceUsd": 0.5848,
+          "change24h": -2.2,
+          "marketCap": 385079840,
+          "fdv": 4291311,
+          "pairCreatedAt": "2026-07-04T08:50:36.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://www.virtuals.io/",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://twitter.com/virtuals_io",
+            "type": "twitter"
+          },
+          {
+            "url": "https://t.me/virtuals",
+            "type": "telegram"
+          }
+        ]
+      },
+      "hidden": true,
+      "hiddenBy": "preference",
+      "hiddenReason": "user display preference"
+    },
+    {
+      "id": "robinhood:0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+      "chain": "robinhood",
+      "address": "0x18E674231A58c239Dc7DaeDcffE15Ec3A24cff5c",
+      "name": "Hookr.fun",
+      "symbol": "HOOKR",
+      "url": "https://dexscreener.com/robinhood/0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
+      "discoveryRank": 2,
+      "volume24h": {
+        "value": 384865.84,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 1032787.99,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.0189,
+      "change24h": 11.01,
+      "change24hRange": null,
+      "marketCap": 18777315,
+      "fdv": 18777315,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 18777315,
+        "source": {
+          "pairAddress": "0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
+          "dexId": "uniswap",
+          "quoteSymbol": "ETH",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-08-06T04:20:57.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
+          "discoverySlug": "0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x0000000000000000000000000000000000000000",
+            "symbol": "ETH",
+            "name": "Ether"
+          },
+          "volume24h": 384865.84,
+          "liquidityUsd": 1032787.99,
+          "priceUsd": 0.0189,
+          "change24h": 11.01,
+          "marketCap": 18777315,
+          "fdv": 18777315,
+          "pairCreatedAt": "2026-08-06T04:20:57.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://hookr.fun/",
+            "label": "Website"
+          },
+          {
+            "url": "https://hookr.fun/docs",
+            "label": "Docs"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/hookrfun",
+            "type": "twitter"
+          },
+          {
+            "url": "https://discord.gg/UfWJtCrJUT",
+            "type": "discord"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "robinhood:0x000050e18ffa3f8f7ad170eb9cef160eb3ed1111",
+      "chain": "robinhood",
+      "address": "0x000050E18ffa3F8F7aD170Eb9CeF160eb3Ed1111",
+      "name": "Torch",
+      "symbol": "TORCH",
+      "url": "https://dexscreener.com/robinhood/0x1649550af1e3363b4c25236434530af7e6886b183e1f574a98fdd1d04d287a2d",
+      "discoveryRank": 6,
+      "volume24h": {
+        "value": 298142.77,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 2171310.71,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.009595,
+      "change24h": 3.19,
+      "change24hRange": null,
+      "marketCap": 9191712,
+      "fdv": 9191712,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 9191712,
+        "source": {
+          "pairAddress": "0x1649550af1e3363b4c25236434530af7e6886b183e1f574a98fdd1d04d287a2d",
+          "dexId": "uniswap",
+          "quoteSymbol": "ETH",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-10-10T18:21:48.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0x1649550af1e3363b4c25236434530af7e6886b183e1f574a98fdd1d04d287a2d",
+          "discoverySlug": "0x1649550af1e3363b4c25236434530af7e6886b183e1f574a98fdd1d04d287a2d",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x1649550af1e3363b4c25236434530af7e6886b183e1f574a98fdd1d04d287a2d",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x0000000000000000000000000000000000000000",
+            "symbol": "ETH",
+            "name": "Ether"
+          },
+          "volume24h": 298142.77,
+          "liquidityUsd": 2171310.71,
+          "priceUsd": 0.009595,
+          "change24h": 3.19,
+          "marketCap": 9191712,
+          "fdv": 9191712,
+          "pairCreatedAt": "2026-10-10T18:21:48.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://torchpad.fun",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/Torchpaddotfun",
+            "type": "twitter"
+          },
+          {
+            "url": "https://t.me/torchpaddotfunofficial",
+            "type": "telegram"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    },
+    {
+      "id": "robinhood:0xfce34d21a92069100e3226638140706cf03a266e",
+      "chain": "robinhood",
+      "address": "0xfCE34D21A92069100E3226638140706cF03a266E",
+      "name": "Goldstein",
+      "symbol": "GLDSTN",
+      "url": "https://dexscreener.com/robinhood/0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e",
+      "discoveryRank": 8,
+      "volume24h": {
+        "value": 258271.2,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "liquidity": {
+        "value": 616211.7,
+        "poolsWithValue": 1,
+        "poolsTotal": 1,
+        "partial": false
+      },
+      "price": 0.006135,
+      "change24h": -4.97,
+      "change24hRange": null,
+      "marketCap": 2182178,
+      "fdv": 6135884,
+      "valuation": {
+        "metric": "marketCap",
+        "value": 2182178,
+        "source": {
+          "pairAddress": "0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e",
+          "dexId": "uniswap",
+          "quoteSymbol": "USDG",
+          "rule": "most liquid returned pool"
+        }
+      },
+      "oldestPoolAt": "2026-09-14T13:20:24.000Z",
+      "oldestPoolAtLabel": "pool creation time (not a project launch date)",
+      "flags": [],
+      "pools": [
+        {
+          "pairAddress": "0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e",
+          "discoverySlug": "0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e",
+          "labels": [
+            "v4"
+          ],
+          "quote": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "symbol": "USDG",
+            "name": "Global Dollar"
+          },
+          "volume24h": 258271.2,
+          "liquidityUsd": 616211.7,
+          "priceUsd": 0.006135,
+          "change24h": -4.97,
+          "marketCap": 2182178,
+          "fdv": 6135884,
+          "pairCreatedAt": "2026-09-14T13:20:24.000Z"
+        }
+      ],
+      "alsoQuotedIn": [],
+      "info": {
+        "websites": [
+          {
+            "url": "https://www.goldsteingroup.xyz/",
+            "label": "Website"
+          }
+        ],
+        "socials": [
+          {
+            "url": "https://x.com/GldstnOnChain",
+            "type": "twitter"
+          },
+          {
+            "url": "https://discord.gg/goldsteingroup",
+            "type": "discord"
+          }
+        ]
+      },
+      "hidden": false,
+      "hiddenBy": null,
+      "hiddenReason": null
+    }
+  ],
+  "compatibilityKey": "e6b2553f2ee495ca"
+}

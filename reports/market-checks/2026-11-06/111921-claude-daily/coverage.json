@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "runId": "2026-11-06T111921-claude-daily",
+  "producer": "claude-local",
+  "finishedAt": "2026-11-06T07:46:31.041Z",
+  "scopes": {
+    "sol": {
+      "discovery": {
+        "status": "ok",
+        "reason": null,
+        "observedAt": "2026-11-06T07:24:56.722Z",
+        "rows": 46,
+        "method": "claude-in-chrome",
+        "url": "https://dexscreener.com/solana?rankBy=trendingScoreH6&order=desc&minMarketCap=1000000&minAge=72&min24HVol=1000000&profile=1",
+        "possibleTruncation": false
+      },
+      "market": {
+        "status": "complete",
+        "window": {
+          "from": "2026-11-06T07:40:06.380Z",
+          "to": "2026-11-06T07:40:06.593Z"
+        },
+        "counts": {
+          "discoveredPools": 46,
+          "resolvedPools": 46,
+          "unresolvedPools": 0,
+          "unexpectedPools": 0,
+          "excludedPools": 2,
+          "tokens": 24,
+          "hiddenTokens": 12,
+          "autoHiddenTokens": 4,
+          "autoHidden": {
+            "quotePricing": 3,
+            "volumeToLiquidity": 1
+          },
+          "displayedTokens": 12
+        },
+        "unresolvedPools": [],
+        "failedRequests": [],
+        "excludedPools": 2,
+        "hidden": [
+          {
+            "id": "solana:oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+            "symbol": "ORE"
+          },
+          {
+            "id": "solana:JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+            "symbol": "JUP"
+          },
+          {
+            "id": "solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+            "symbol": "PUMP"
+          },
+          {
+            "id": "solana:METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+            "symbol": "MET"
+          },
+          {
+            "id": "solana:4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+            "symbol": "RAY"
+          },
+          {
+            "id": "solana:6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+            "symbol": "TRUMP"
+          },
+          {
+            "id": "solana:KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+            "symbol": "KMNO"
+          },
+          {
+            "id": "solana:HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+            "symbol": "PYTH"
+          },
+          {
+            "id": "solana:3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG",
+            "symbol": "NEAR"
+          },
+          {
+            "id": "solana:AaEhFTX4naHSWSXz9TVe5QgLbtSLT8ZqYJGZzDDcoroh",
+            "symbol": "JUPCAT"
+          },
+          {
+            "id": "solana:BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+            "symbol": "BP"
+          },
+          {
+            "id": "solana:Ax8PSfCXxmxb8C8kYTzN5CPpTe6PyeZfFf8rrXNCjupx",
+            "symbol": "MM"
+          }
+        ]
+      },
+      "evidence": null,
+      "research": {
+        "status": "not requested",
+        "completedAt": null,
+        "counts": {
+          "displayed": 12,
+          "researched": 0,
+          "complete": 0,
+          "partial": 0,
+          "incomplete": 0,
+          "notResearched": 12
+        },
+        "gaps": [],
+        "webReads": 0
+      },
+      "comparison": {
+        "prior": {
+          "runId": "2026-11-04T121406-claude-daily",
+          "path": "2026-11-04/121406-claude-daily",
+          "observedAt": "2026-11-04T08:15:32.861Z",
+          "discoveredPools": 43
+        },
+        "reason": null,
+        "newlySurfaced": 1,
+        "noLongerQualifying": 5
+      }
+    },
+    "rh": {
+      "discovery": {
+        "status": "ok",
+        "reason": null,
+        "observedAt": "2026-11-06T07:29:24.262Z",
+        "rows": 40,
+        "method": "claude-in-chrome",
+        "url": "https://dexscreener.com/robinhood?rankBy=trendingScoreH6&order=desc&minMarketCap=1000000&minAge=72&min24HVol=250000&profile=1",
+        "possibleTruncation": false
+      },
+      "market": {
+        "status": "complete",
+        "window": {
+          "from": "2026-11-06T07:40:06.869Z",
+          "to": "2026-11-06T07:40:07.076Z"
+        },
+        "counts": {
+          "discoveredPools": 40,
+          "resolvedPools": 40,
+          "unresolvedPools": 0,
+          "unexpectedPools": 0,
+          "excludedPools": 0,
+          "tokens": 23,
+          "hiddenTokens": 3,
+          "autoHiddenTokens": 0,
+          "autoHidden": {
+            "quotePricing": 0,
+            "volumeToLiquidity": 0
+          },
+          "displayedTokens": 20
+        },
+        "unresolvedPools": [],
+        "failedRequests": [],
+        "excludedPools": 0,
+        "hidden": [
+          {
+            "id": "robinhood:0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5",
+            "symbol": "CRCL"
+          },
+          {
+            "id": "robinhood:0xad25ac6c84d497db898fa1e8387bf6af3532a1c4",
+            "symbol": "BABA"
+          },
+          {
+            "id": "robinhood:0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31",
+            "symbol": "VIRTUAL"
+          }
+        ]
+      },
+      "evidence": null,
+      "research": {
+        "status": "not requested",
+        "completedAt": null,
+        "counts": {
+          "displayed": 20,
+          "researched": 0,
+          "complete": 0,
+          "partial": 0,
+          "incomplete": 0,
+          "notResearched": 20
+        },
+        "gaps": [],
+        "webReads": 0
+      },
+      "comparison": {
+        "prior": {
+          "runId": "2026-11-04T121406-claude-daily",
+          "path": "2026-11-04/121406-claude-daily",
+          "observedAt": "2026-11-04T08:15:33.380Z",
+          "discoveredPools": 39
+        },
+        "reason": null,
+        "newlySurfaced": 8,
+        "noLongerQualifying": 4
+      }
+    }
+  },
+  "budget": {
+    "limits": {
+      "discoveryPageLoadsPerScope": 1,
+      "extraDiscoveryPageIfFull": true,
+      "fullPageRows": 100,
+      "pairCallsPerRun": 10,
+      "retriesPerCall": 2,
+      "researchReadsPerProject": 3,
+      "xReadsPerProject": 1,
+      "solanaRpcCallsPerRun": 1,
+      "robinhoodRegistryReadsPerRun": 1,
+      "webSearchesPerIncompleteRow": 1
+    },
+    "used": {
+      "discoveryPageLoads:sol": 2,
+      "discoveryPageLoads:rh": 1,
+      "pairCallsPerRun": 4,
+      "webSearches:sol": 0,
+      "webFetches:sol": 0,
+      "webSearches:rh": 0,
+      "webFetches:rh": 0
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "runId": "2026-11-16T120326-claude-daily",
+  "producer": "claude-local",
+  "finishedAt": "2026-11-16T08:06:29.347Z",
+  "scopes": {
+    "sol": {
+      "discovery": {
+        "status": "blocked",
+        "reason": "discovery script matched 0 rows (.ds-dex-table not on page) while 23 pair rows were visible; page loaded, no challenge",
+        "observedAt": "2026-11-16T08:05:48.277Z",
+        "rows": 0,
+        "method": "claude-in-chrome",
+        "url": "https://dexscreener.com/solana?rankBy=trendingScoreH6&order=desc&minMarketCap=1000000&minAge=72&min24HVol=1000000&profile=1",
+        "possibleTruncation": false
+      },
+      "market": {
+        "status": "not run"
+      },
+      "evidence": null,
+      "research": {
+        "status": "not requested",
+        "completedAt": null,
+        "counts": {
+          "displayed": 0,
+          "researched": 0,
+          "complete": 0,
+          "partial": 0,
+          "incomplete": 0,
+          "notResearched": 0
+        },
+        "gaps": [],
+        "webReads": 0
+      },
+      "comparison": null
+    },
+    "rh": {
+      "discovery": {
+        "status": "blocked",
+        "reason": "discovery script matched 0 rows (.ds-dex-table not on page) while pair rows were visible; page loaded, no challenge",
+        "observedAt": "2026-11-16T08:06:29.294Z",
+        "rows": 0,
+        "method": "claude-in-chrome",
+        "url": "https://dexscreener.com/robinhood?rankBy=trendingScoreH6&order=desc&minMarketCap=1000000&minAge=72&min24HVol=250000&profile=1",
+        "possibleTruncation": false
+      },
+      "market": {
+        "status": "not run"
+      },
+      "evidence": null,
+      "research": {
+        "status": "not requested",
+        "completedAt": null,
+        "counts": {
+          "displayed": 0,
+          "researched": 0,
+          "complete": 0,
+          "partial": 0,
+          "incomplete": 0,
+          "notResearched": 0
+        },
+        "gaps": [],
+        "webReads": 0
+      },
+      "comparison": null
+    }
+  },
+  "budget": {
+    "limits": {
+      "discoveryPageLoadsPerScope": 1,
+      "extraDiscoveryPageIfFull": true,
+      "fullPageRows": 100,
+      "pairCallsPerRun": 10,
+      "retriesPerCall": 2,
+      "researchReadsPerProject": 3,
+      "xReadsPerProject": 1,
+      "solanaRpcCallsPerRun": 1,
+      "robinhoodRegistryReadsPerRun": 1,
+      "webSearchesPerIncompleteRow": 1
+    },
+    "used": {
+      "discoveryPageLoads:sol": 0,
+      "discoveryPageLoads:rh": 0,
+      "webSearches:sol": 0,
+      "webFetches:sol": 0,
+      "webSearches:rh": 0,
+      "webFetches:rh": 0
+    }
+  }
+}

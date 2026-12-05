@@ -1,0 +1,948 @@
+{
+  "schemaVersion": 1,
+  "scope": "sol",
+  "chain": "solana",
+  "requests": [
+    {
+      "url": "https://api.dexscreener.com/latest/dex/pairs/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv,2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd,guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1,bofa2viusudpbtums2krug6ahnemawjnfwqtjdgx5bkw,62phjxdxrhottqfdz7mblsd655ffdr7yvu3qjxhjzxkp,3ndjn1njvukgrjbc1hhvper6kwtzkhdydrpycjyx3cxk,2axxcn6on9bbt5owwmth53c7qhuxvhleu718kqt8rvy2,7o3bfxjedl6wzuwk1vr8nvewsjta2hhjhbgua95nfdda,d8ytn2cjxode17hhh7zarvkekbnkpuk4hu31zjcenmpl,9txiurrw7kbejlhzxtxdxys2ree43uh2e7k1kocgdm9b,c8gr6auuq9hedsyjzoepncdjpojpzwqg5mtqbeounnwg,bztgqeys6exuxicyphecyq7pybqodxqmvkjubp4r8muu",
+      "addresses": [
+        "ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
+        "2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd",
+        "guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1",
+        "bofa2viusudpbtums2krug6ahnemawjnfwqtjdgx5bkw",
+        "62phjxdxrhottqfdz7mblsd655ffdr7yvu3qjxhjzxkp",
+        "3ndjn1njvukgrjbc1hhvper6kwtzkhdydrpycjyx3cxk",
+        "2axxcn6on9bbt5owwmth53c7qhuxvhleu718kqt8rvy2",
+        "7o3bfxjedl6wzuwk1vr8nvewsjta2hhjhbgua95nfdda",
+        "d8ytn2cjxode17hhh7zarvkekbnkpuk4hu31zjcenmpl",
+        "9txiurrw7kbejlhzxtxdxys2ree43uh2e7k1kocgdm9b",
+        "c8gr6auuq9hedsyjzoepncdjpojpzwqg5mtqbeounnwg",
+        "bztgqeys6exuxicyphecyq7pybqodxqmvkjubp4r8muu"
+      ],
+      "attempt": 1,
+      "requestedAt": "2026-11-27T07:05:54.036Z",
+      "receivedAt": "2026-11-27T07:05:54.303Z",
+      "status": 200,
+      "headers": {
+        "date": "Fri, 27 Nov 2026 07:05:54 GMT",
+        "age": null,
+        "cacheControl": "public, max-age=30",
+        "cfCacheStatus": "MISS",
+        "cfRay": "a60f49811f3e1bd1-EVN",
+        "cfMitigated": null
+      },
+      "ok": true,
+      "returned": 12
+    }
+  ],
+  "responses": [
+    {
+      "url": "https://api.dexscreener.com/latest/dex/pairs/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv,2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd,guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1,bofa2viusudpbtums2krug6ahnemawjnfwqtjdgx5bkw,62phjxdxrhottqfdz7mblsd655ffdr7yvu3qjxhjzxkp,3ndjn1njvukgrjbc1hhvper6kwtzkhdydrpycjyx3cxk,2axxcn6on9bbt5owwmth53c7qhuxvhleu718kqt8rvy2,7o3bfxjedl6wzuwk1vr8nvewsjta2hhjhbgua95nfdda,d8ytn2cjxode17hhh7zarvkekbnkpuk4hu31zjcenmpl,9txiurrw7kbejlhzxtxdxys2ree43uh2e7k1kocgdm9b,c8gr6auuq9hedsyjzoepncdjpojpzwqg5mtqbeounnwg,bztgqeys6exuxicyphecyq7pybqodxqmvkjubp4r8muu",
+      "receivedAt": "2026-11-27T07:05:54.303Z",
+      "pairs": [
+        {
+          "chainId": "solana",
+          "dexId": "pumpswap",
+          "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
+          "pairAddress": "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv",
+          "baseToken": {
+            "address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+            "name": "The Bruhvengers",
+            "symbol": "BRUH"
+          },
+          "quoteToken": {
+            "address": "So11111111111111111111111111111111111111112",
+            "name": "Wrapped SOL",
+            "symbol": "SOL"
+          },
+          "priceNative": "0.00007641",
+          "priceUsd": "0.005578",
+          "txns": {
+            "m5": {
+              "buys": 10,
+              "sells": 6
+            },
+            "h1": {
+              "buys": 131,
+              "sells": 75
+            },
+            "h6": {
+              "buys": 2478,
+              "sells": 1447
+            },
+            "h24": {
+              "buys": 4986,
+              "sells": 3336
+            }
+          },
+          "volume": {
+            "h24": 1166069.2,
+            "h6": 484043.82,
+            "h1": 16481.88,
+            "m5": 817.15
+          },
+          "priceChange": {
+            "m5": -0.59,
+            "h1": 0.62,
+            "h6": -33.03,
+            "h24": -48.2
+          },
+          "liquidity": {
+            "base": 16882520,
+            "quote": 1277.149,
+            "usd": 187408.03
+          },
+          "fdv": 5522983,
+          "marketCap": 5522983,
+          "pairCreatedAt": 1794025843000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/Y_n6IxPbU1FTLt2f?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/KJWpJXBPr2YchWw2?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?timestamp=1795763100000",
+            "websites": [
+              {
+                "url": "https://bruhvengers.fun/",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/bruhvengersfun",
+                "type": "twitter"
+              }
+            ]
+          },
+          "boosts": {
+            "active": 10
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "pumpswap",
+          "url": "https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd",
+          "pairAddress": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+          "baseToken": {
+            "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+            "name": "Pump",
+            "symbol": "PUMP"
+          },
+          "quoteToken": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "name": "USD Coin",
+            "symbol": "USDC"
+          },
+          "priceNative": "0.002645",
+          "priceUsd": "0.002645",
+          "txns": {
+            "m5": {
+              "buys": 0,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 7,
+              "sells": 123
+            },
+            "h6": {
+              "buys": 552,
+              "sells": 551
+            },
+            "h24": {
+              "buys": 2498,
+              "sells": 3122
+            }
+          },
+          "volume": {
+            "h24": 1693249.39,
+            "h6": 437107.56,
+            "h1": 34216.96
+          },
+          "priceChange": {
+            "h1": -0.66,
+            "h6": 2.11,
+            "h24": 0.84
+          },
+          "liquidity": {
+            "base": 3480911386,
+            "quote": 9236541,
+            "usd": 18445592.35
+          },
+          "fdv": 2170806619,
+          "marketCap": 932421758,
+          "pairCreatedAt": 1752512149000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/a0d07b12d0c34be414b8ac98a827ff862cfd684554c8da4c63fa647eef0af501?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/986e66945a1887359c4554253c9c02c3d21805f5d562132e14bf9677f9f38cf5?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn?timestamp=1795763100000",
+            "websites": [
+              {
+                "url": "https://pump.fun",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/pumpfun",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "raydium",
+          "url": "https://dexscreener.com/solana/guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1",
+          "pairAddress": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
+          "labels": [
+            "CLMM"
+          ],
+          "baseToken": {
+            "address": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+            "name": "Moonbirds",
+            "symbol": "BIRB"
+          },
+          "quoteToken": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "name": "USD Coin",
+            "symbol": "USDC"
+          },
+          "priceNative": "0.05600",
+          "priceUsd": "0.05600",
+          "txns": {
+            "m5": {
+              "buys": 79,
+              "sells": 33
+            },
+            "h1": {
+              "buys": 508,
+              "sells": 474
+            },
+            "h6": {
+              "buys": 5054,
+              "sells": 5241
+            },
+            "h24": {
+              "buys": 16887,
+              "sells": 17707
+            }
+          },
+          "volume": {
+            "h24": 1515411.15,
+            "h6": 354546.72,
+            "h1": 26465.42,
+            "m5": 5474.39
+          },
+          "priceChange": {
+            "m5": 0.09,
+            "h1": -1,
+            "h6": 3.3,
+            "h24": 2.53
+          },
+          "liquidity": {
+            "base": 6180660,
+            "quote": 1140701,
+            "usd": 1486853.57
+          },
+          "fdv": 56005602,
+          "marketCap": 15961597,
+          "pairCreatedAt": 1769597565000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/634081eec8ea5f649b6b8454c58682e840735bf9516d6bc13f7e9a11499f1400?width=800&height=800&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG?timestamp=1795763100000",
+            "websites": [
+              {
+                "url": "https://moonbirds.com/",
+                "label": "Website "
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/moonbirds",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "orca",
+          "url": "https://dexscreener.com/solana/bofa2viusudpbtums2krug6ahnemawjnfwqtjdgx5bkw",
+          "pairAddress": "BofA2ViUSudPBTUms2KRuG6AHNeMawjNfwqTJDgx5BKW",
+          "labels": [
+            "wp"
+          ],
+          "baseToken": {
+            "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+            "name": "Pump",
+            "symbol": "PUMP"
+          },
+          "quoteToken": {
+            "address": "So11111111111111111111111111111111111111112",
+            "name": "Wrapped SOL",
+            "symbol": "SOL"
+          },
+          "priceNative": "0.00003641",
+          "priceUsd": "0.002657",
+          "txns": {
+            "m5": {
+              "buys": 1,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 103,
+              "sells": 183
+            },
+            "h6": {
+              "buys": 1127,
+              "sells": 1068
+            },
+            "h24": {
+              "buys": 5887,
+              "sells": 5660
+            }
+          },
+          "volume": {
+            "h24": 1646966.35,
+            "h6": 407456.83,
+            "h1": 52986.04
+          },
+          "priceChange": {
+            "m5": 0.32,
+            "h1": -0.78,
+            "h6": 2.49,
+            "h24": 1.61
+          },
+          "liquidity": {
+            "base": 632879043,
+            "quote": 7035.8736,
+            "usd": 2195188.04
+          },
+          "fdv": 2657320733,
+          "marketCap": 936567406,
+          "pairCreatedAt": 1757950458000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/a0d07b12d0c34be414b8ac98a827ff862cfd684554c8da4c63fa647eef0af501?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/986e66945a1887359c4554253c9c02c3d21805f5d562132e14bf9677f9f38cf5?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn?timestamp=1795763100000",
+            "websites": [
+              {
+                "url": "https://pump.fun",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/pumpfun",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/62phjxdxrhottqfdz7mblsd655ffdr7yvu3qjxhjzxkp",
+          "pairAddress": "62PhjxDxRhoTTQFdz7mbLsd655FFdR7yvu3qJXhjZxKP",
+          "labels": [
+            "DLMM"
+          ],
+          "baseToken": {
+            "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+            "name": "Claudia",
+            "symbol": "CLAUDIA"
+          },
+          "quoteToken": {
+            "address": "Ax8PSfCXxmxb8C8kYTzN5CPpTe6PyeZfFf8rrXNCjupx",
+            "name": "Milk Money",
+            "symbol": "MM"
+          },
+          "priceNative": "9.06588",
+          "priceUsd": "85.59",
+          "txns": {
+            "m5": {
+              "buys": 0,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 7,
+              "sells": 2
+            },
+            "h6": {
+              "buys": 36,
+              "sells": 32
+            },
+            "h24": {
+              "buys": 185,
+              "sells": 186
+            }
+          },
+          "volume": {
+            "h24": 41685024.39,
+            "h6": 7869114.6,
+            "h1": 839940.59
+          },
+          "priceChange": {
+            "h1": 1.01,
+            "h6": 0.49,
+            "h24": 1.99
+          },
+          "liquidity": {
+            "base": 92570,
+            "quote": 633211,
+            "usd": 13901476.27
+          },
+          "fdv": 80990760463,
+          "marketCap": 80990760463,
+          "pairCreatedAt": 1795092398000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/qF2ypYau95TgBZR8?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/fGrMUqZ31YKjxmk0?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?timestamp=1795763100000",
+            "websites": [
+              {
+                "url": "https://claudia.gallery/",
+                "label": "Website"
+              },
+              {
+                "url": "https://x.com/claudia_popstar",
+                "label": "Popstar"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/SolClaudia_",
+                "type": "twitter"
+              },
+              {
+                "url": "https://www.instagram.com/claudiathepopstar/",
+                "type": "instagram"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "orca",
+          "url": "https://dexscreener.com/solana/3ndjn1njvukgrjbc1hhvper6kwtzkhdydrpycjyx3cxk",
+          "pairAddress": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+          "labels": [
+            "wp"
+          ],
+          "baseToken": {
+            "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+            "name": "Kamino",
+            "symbol": "KMNO"
+          },
+          "quoteToken": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "name": "USD Coin",
+            "symbol": "USDC"
+          },
+          "priceNative": "0.02399",
+          "priceUsd": "0.02399",
+          "txns": {
+            "m5": {
+              "buys": 32,
+              "sells": 1
+            },
+            "h1": {
+              "buys": 186,
+              "sells": 179
+            },
+            "h6": {
+              "buys": 2076,
+              "sells": 1771
+            },
+            "h24": {
+              "buys": 6682,
+              "sells": 5908
+            }
+          },
+          "volume": {
+            "h24": 1011287.42,
+            "h6": 300744.76,
+            "h1": 32061.29,
+            "m5": 1998.18
+          },
+          "priceChange": {
+            "m5": 0.17,
+            "h1": -0.02,
+            "h6": 1.34,
+            "h24": 1.6
+          },
+          "liquidity": {
+            "base": 46921411,
+            "quote": 321957,
+            "usd": 1447873.81
+          },
+          "fdv": 239957608,
+          "marketCap": 145947029,
+          "pairCreatedAt": 1728555415000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/b3b9a0026bec75db0e4ecb6e023901a812dad85d3ffa1d2ec8b3a53ca498da31?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/d2300fb2f8c6d9de3824445aeccc919a82de03a1f2f32ed87953093a920eed34?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS?timestamp=1795763100000",
+            "websites": [],
+            "socials": [
+              {
+                "url": "https://x.com/KaminoFinance",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "raydium",
+          "url": "https://dexscreener.com/solana/2axxcn6on9bbt5owwmth53c7qhuxvhleu718kqt8rvy2",
+          "pairAddress": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+          "labels": [
+            "CLMM"
+          ],
+          "baseToken": {
+            "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+            "name": "Raydium",
+            "symbol": "RAY"
+          },
+          "quoteToken": {
+            "address": "So11111111111111111111111111111111111111112",
+            "name": "Wrapped SOL",
+            "symbol": "SOL"
+          },
+          "priceNative": "0.01833",
+          "priceUsd": "1.33",
+          "txns": {
+            "m5": {
+              "buys": 27,
+              "sells": 17
+            },
+            "h1": {
+              "buys": 311,
+              "sells": 409
+            },
+            "h6": {
+              "buys": 2353,
+              "sells": 2763
+            },
+            "h24": {
+              "buys": 9648,
+              "sells": 7922
+            }
+          },
+          "volume": {
+            "h24": 1328852.36,
+            "h6": 454744.26,
+            "h1": 53096.25,
+            "m5": 2094.5
+          },
+          "priceChange": {
+            "m5": -0.01,
+            "h1": -0.55,
+            "h6": 2.07,
+            "h24": 1.93
+          },
+          "liquidity": {
+            "base": 476741,
+            "quote": 11146,
+            "usd": 1451717.51
+          },
+          "fdv": 742716394,
+          "marketCap": 361273203,
+          "pairCreatedAt": 1723699296000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/654ec0cee3ecf3fd5d55c56302d82300ee114ee1ff91e52897798b486993f6c8?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/1da07e256a9a70fbdc532be8a1a78770de144c1d961bf565f7e3739341887db3?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R?timestamp=1795763100000",
+            "websites": [],
+            "socials": [
+              {
+                "url": "https://x.com/raydiumprotocol",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/7o3bfxjedl6wzuwk1vr8nvewsjta2hhjhbgua95nfdda",
+          "pairAddress": "7o3bfXjeDL6Wzuwk1VR8nvEwSJTA2hHJhBgUA95nFDDa",
+          "labels": [
+            "DLMM"
+          ],
+          "baseToken": {
+            "address": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+            "name": "Backpack",
+            "symbol": "BP"
+          },
+          "quoteToken": {
+            "address": "So11111111111111111111111111111111111111112",
+            "name": "Wrapped SOL",
+            "symbol": "SOL"
+          },
+          "priceNative": "0.01085",
+          "priceUsd": "0.7921",
+          "txns": {
+            "m5": {
+              "buys": 4,
+              "sells": 2
+            },
+            "h1": {
+              "buys": 48,
+              "sells": 56
+            },
+            "h6": {
+              "buys": 404,
+              "sells": 641
+            },
+            "h24": {
+              "buys": 1979,
+              "sells": 1777
+            }
+          },
+          "volume": {
+            "h24": 1079344.36,
+            "h6": 337762.26,
+            "h1": 41251.26,
+            "m5": 800.26
+          },
+          "priceChange": {
+            "m5": -0.05,
+            "h1": -0.36,
+            "h6": 5.52,
+            "h24": -6.86
+          },
+          "liquidity": {
+            "base": 223834,
+            "quote": 1436.9642,
+            "usd": 282205.64
+          },
+          "fdv": 792135679,
+          "marketCap": 198032661,
+          "pairCreatedAt": 1774269287000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/lRgHuo2WCyUOAcFJ?width=800&height=800&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy?timestamp=1795763100000",
+            "websites": [
+              {
+                "url": "https://backpack.exchange/",
+                "label": "Website"
+              },
+              {
+                "url": "https://learn.backpack.exchange/blog/backpack-token-ticker-bp",
+                "label": "Docs"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/Backpack",
+                "type": "twitter"
+              },
+              {
+                "url": "https://discord.gg/backpack",
+                "type": "discord"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/d8ytn2cjxode17hhh7zarvkekbnkpuk4hu31zjcenmpl",
+          "pairAddress": "D8YtN2CJXodE17hhh7zARVKEKbNkPuK4hu31ZjCeNmpL",
+          "labels": [
+            "DLMM"
+          ],
+          "baseToken": {
+            "address": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+            "name": "Meteora",
+            "symbol": "MET"
+          },
+          "quoteToken": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "name": "USD Coin",
+            "symbol": "USDC"
+          },
+          "priceNative": "0.2075",
+          "priceUsd": "0.2075",
+          "txns": {
+            "m5": {
+              "buys": 7,
+              "sells": 10
+            },
+            "h1": {
+              "buys": 84,
+              "sells": 69
+            },
+            "h6": {
+              "buys": 403,
+              "sells": 430
+            },
+            "h24": {
+              "buys": 1123,
+              "sells": 1101
+            }
+          },
+          "volume": {
+            "h24": 1381990.63,
+            "h6": 549706.03,
+            "h1": 95495.22,
+            "m5": 19296.1
+          },
+          "priceChange": {
+            "h1": -0.08,
+            "h6": 1.93,
+            "h24": -0.99
+          },
+          "liquidity": {
+            "base": 2264638,
+            "quote": 481571,
+            "usd": 951517.56
+          },
+          "fdv": 207514854,
+          "marketCap": 118553994,
+          "pairCreatedAt": 1794336969000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/5abfb09db170399c8cb26f4903295dbbf9c5c6ebd1ffca33920023bce4e56581?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/e22ab03de1fe00f6eeb1937609e7974d07325c9e0dbf5b9e26380abf6f68e45c?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL?timestamp=1795763100000",
+            "websites": [
+              {
+                "url": "https://www.meteora.ag/",
+                "label": "Website"
+              },
+              {
+                "url": "https://docs.meteora.ag/",
+                "label": "Docs"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/MeteoraAG",
+                "type": "twitter"
+              },
+              {
+                "url": "https://discord.com/invite/meteora",
+                "type": "discord"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "orca",
+          "url": "https://dexscreener.com/solana/9txiurrw7kbejlhzxtxdxys2ree43uh2e7k1kocgdm9b",
+          "pairAddress": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+          "labels": [
+            "wp"
+          ],
+          "baseToken": {
+            "address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+            "name": "PayPal USD",
+            "symbol": "PYUSD"
+          },
+          "quoteToken": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "name": "USD Coin",
+            "symbol": "USDC"
+          },
+          "priceNative": "1.00003917",
+          "priceUsd": "1.000039",
+          "txns": {
+            "m5": {
+              "buys": 0,
+              "sells": 1
+            },
+            "h1": {
+              "buys": 1,
+              "sells": 2
+            },
+            "h6": {
+              "buys": 8,
+              "sells": 28
+            },
+            "h24": {
+              "buys": 100,
+              "sells": 697
+            }
+          },
+          "volume": {
+            "h24": 2692061.63,
+            "h6": 174992.63,
+            "h1": 13.13,
+            "m5": 0.3
+          },
+          "priceChange": {
+            "m5": -0.02,
+            "h24": 0.02
+          },
+          "liquidity": {
+            "base": 8900119,
+            "quote": 8663054,
+            "usd": 17563523.02
+          },
+          "fdv": 154349472,
+          "marketCap": 154349472,
+          "pairCreatedAt": 1739746605000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/18c0909847ba95456825e52ac221aa5623aed21e757948fb3ea6ad8241b7cfb0?width=800&height=800&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo?timestamp=1795763100000",
+            "websites": [],
+            "socials": [
+              {
+                "url": "https://x.com/DollarDreamYT",
+                "type": "twitter"
+              },
+              {
+                "url": "https://t.me/dollarcallz",
+                "type": "telegram"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "meteora",
+          "url": "https://dexscreener.com/solana/c8gr6auuq9hedsyjzoepncdjpojpzwqg5mtqbeounnwg",
+          "pairAddress": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+          "labels": [
+            "DLMM"
+          ],
+          "baseToken": {
+            "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+            "name": "Jupiter",
+            "symbol": "JUP"
+          },
+          "quoteToken": {
+            "address": "So11111111111111111111111111111111111111112",
+            "name": "Wrapped SOL",
+            "symbol": "SOL"
+          },
+          "priceNative": "0.003437",
+          "priceUsd": "0.2509",
+          "txns": {
+            "m5": {
+              "buys": 1,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 27,
+              "sells": 24
+            },
+            "h6": {
+              "buys": 237,
+              "sells": 243
+            },
+            "h24": {
+              "buys": 1056,
+              "sells": 1206
+            }
+          },
+          "volume": {
+            "h24": 1692238.59,
+            "h6": 377644.94,
+            "h1": 35965.76
+          },
+          "priceChange": {
+            "m5": 1.5,
+            "h1": 1.39,
+            "h6": 4.72,
+            "h24": 8.53
+          },
+          "liquidity": {
+            "base": 3199796,
+            "quote": 12015,
+            "usd": 1680074.39
+          },
+          "fdv": 1756557096,
+          "marketCap": 832954210,
+          "pairCreatedAt": 1706713193000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/4afaadf0f388adf44bd3a33cedfc601938f74ab7ede6d78e4063777bb0f64780?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/97669b5c651a5568520c92b0d265278d9368368e69fa88b9aeb3815e35f9c8ea?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN?timestamp=1795763100000",
+            "websites": [
+              {
+                "url": "https://jup.ag",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://twitter.com/JupiterExchange",
+                "type": "twitter"
+              },
+              {
+                "url": "https://discord.gg/jup",
+                "type": "discord"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "solana",
+          "dexId": "raydium",
+          "url": "https://dexscreener.com/solana/bztgqeys6exuxicyphecyq7pybqodxqmvkjubp4r8muu",
+          "pairAddress": "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU",
+          "labels": [
+            "CLMM"
+          ],
+          "baseToken": {
+            "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "name": "USD Coin",
+            "symbol": "USDC"
+          },
+          "quoteToken": {
+            "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+            "name": "USDT",
+            "symbol": "USDT"
+          },
+          "priceNative": "1.001195",
+          "priceUsd": "1.0011",
+          "txns": {
+            "m5": {
+              "buys": 1,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 79,
+              "sells": 2
+            },
+            "h6": {
+              "buys": 348,
+              "sells": 24
+            },
+            "h24": {
+              "buys": 1207,
+              "sells": 121
+            }
+          },
+          "volume": {
+            "h24": 1475248.33,
+            "h6": 299598.26,
+            "h1": 113295.73,
+            "m5": 25
+          },
+          "priceChange": {
+            "h6": 0.01,
+            "h24": 0.01
+          },
+          "liquidity": {
+            "base": 106766,
+            "quote": 1786659,
+            "usd": 1893553.47
+          },
+          "fdv": 9354067741,
+          "marketCap": 69344562974,
+          "pairCreatedAt": 1723699296000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/913e72ef4901644569197a61dd198656ab488e9cd648a326fc2fca21b0d2521d?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/913e72ef4901644569197a61dd198656ab488e9cd648a326fc2fca21b0d2521d?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?timestamp=1795763100000",
+            "websites": [],
+            "socials": []
+          }
+        }
+      ]
+    }
+  ]
+}

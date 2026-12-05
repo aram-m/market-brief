@@ -1,0 +1,1 @@
+**Solana** — no current market data (discovery blocked: discovery extractor matched 0 rows: Dexscreener page rendered its table but the .ds-dex-table row selector no longer exists). No earlier scan is shown in its place.

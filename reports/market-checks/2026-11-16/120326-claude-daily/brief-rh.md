@@ -1,0 +1,1 @@
+**Robinhood** — no current market data (discovery blocked: discovery script matched 0 rows (.ds-dex-table not on page) while pair rows were visible; page loaded, no challenge). No earlier scan is shown in its place.

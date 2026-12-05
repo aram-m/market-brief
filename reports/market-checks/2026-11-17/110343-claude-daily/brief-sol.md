@@ -1,0 +1,1 @@
+**Solana** — no current market data (discovery blocked: discovery script found 0 rows: Dexscreener table markup changed (.ds-dex-table missing; page showed rows)). No earlier scan is shown in its place.

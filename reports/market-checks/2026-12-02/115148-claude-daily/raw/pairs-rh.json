@@ -1,0 +1,1289 @@
+{
+  "schemaVersion": 1,
+  "scope": "rh",
+  "chain": "robinhood",
+  "requests": [
+    {
+      "url": "https://api.dexscreener.com/latest/dex/pairs/robinhood/0x10cc6bd38112cac182db90b6a71d8bb5939526ba,0xd42a491087a15e5afd51feb3606066cc152d2b09,0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269,0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071,0x51b6ca77deae9f17c1d89edfb301ae50053c57a5,0x9cc8c4f6118419a27f113723f1dea646685be55f,0x654e4143e82a5824445ade0824351c2a9acd95a8,0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c,0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a,0xed50bdeea8adc232f159486192a4157281d722ff,0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e,0xe79228d6cae086a58bf5b22220b454e5d1ca4f13da767ea5bbe032d5a1e82e8a,0xdf0d52d5a2d5c9ac2e2e0d61641b11909f5a7b5eea1e9cee75c886cb6cc5edb1,0x769847cb712af540429842af45e2e4d4df5f3993,0xc90def489673a3ab0c4ce61cf75d8635938847a7,0xe40d98d88038e0b844f844dce6ae3c79ec01ec53",
+      "addresses": [
+        "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+        "0xd42a491087a15e5afd51feb3606066cc152d2b09",
+        "0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269",
+        "0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071",
+        "0x51b6ca77deae9f17c1d89edfb301ae50053c57a5",
+        "0x9cc8c4f6118419a27f113723f1dea646685be55f",
+        "0x654e4143e82a5824445ade0824351c2a9acd95a8",
+        "0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c",
+        "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+        "0xed50bdeea8adc232f159486192a4157281d722ff",
+        "0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e",
+        "0xe79228d6cae086a58bf5b22220b454e5d1ca4f13da767ea5bbe032d5a1e82e8a",
+        "0xdf0d52d5a2d5c9ac2e2e0d61641b11909f5a7b5eea1e9cee75c886cb6cc5edb1",
+        "0x769847cb712af540429842af45e2e4d4df5f3993",
+        "0xc90def489673a3ab0c4ce61cf75d8635938847a7",
+        "0xe40d98d88038e0b844f844dce6ae3c79ec01ec53"
+      ],
+      "attempt": 1,
+      "requestedAt": "2026-12-02T07:53:02.750Z",
+      "receivedAt": "2026-12-02T07:53:03.225Z",
+      "status": 200,
+      "headers": {
+        "date": "Wed, 02 Dec 2026 07:53:03 GMT",
+        "age": null,
+        "cacheControl": "public, max-age=30",
+        "cfCacheStatus": "MISS",
+        "cfRay": "a638c1703a121bd1-EVN",
+        "cfMitigated": null
+      },
+      "ok": true,
+      "returned": 16
+    }
+  ],
+  "responses": [
+    {
+      "url": "https://api.dexscreener.com/latest/dex/pairs/robinhood/0x10cc6bd38112cac182db90b6a71d8bb5939526ba,0xd42a491087a15e5afd51feb3606066cc152d2b09,0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269,0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071,0x51b6ca77deae9f17c1d89edfb301ae50053c57a5,0x9cc8c4f6118419a27f113723f1dea646685be55f,0x654e4143e82a5824445ade0824351c2a9acd95a8,0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c,0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a,0xed50bdeea8adc232f159486192a4157281d722ff,0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e,0xe79228d6cae086a58bf5b22220b454e5d1ca4f13da767ea5bbe032d5a1e82e8a,0xdf0d52d5a2d5c9ac2e2e0d61641b11909f5a7b5eea1e9cee75c886cb6cc5edb1,0x769847cb712af540429842af45e2e4d4df5f3993,0xc90def489673a3ab0c4ce61cf75d8635938847a7,0xe40d98d88038e0b844f844dce6ae3c79ec01ec53",
+      "receivedAt": "2026-12-02T07:53:03.225Z",
+      "pairs": [
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "pairAddress": "0x10CC6BD38112cAc182db90B6a71d8Bb5939526bA",
+          "labels": [
+            "v3"
+          ],
+          "baseToken": {
+            "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+            "name": "Pons",
+            "symbol": "PONS"
+          },
+          "quoteToken": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "name": "WETH",
+            "symbol": "WETH"
+          },
+          "priceNative": "0.00006903",
+          "priceUsd": "0.1152",
+          "txns": {
+            "m5": {
+              "buys": 11,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 72,
+              "sells": 3
+            },
+            "h6": {
+              "buys": 171,
+              "sells": 53
+            },
+            "h24": {
+              "buys": 983,
+              "sells": 645
+            }
+          },
+          "volume": {
+            "h24": 300413.57,
+            "h6": 26681.32,
+            "h1": 9228.26,
+            "m5": 1169.29
+          },
+          "priceChange": {
+            "m5": 0.18,
+            "h1": 1.55,
+            "h6": 2.61,
+            "h24": -2.33
+          },
+          "liquidity": {
+            "base": 6022804,
+            "quote": 377.495,
+            "usd": 1324055.45
+          },
+          "fdv": 76900999,
+          "marketCap": 76900999,
+          "pairCreatedAt": 1783975341000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/dkmXs8KYMyMXjuU1?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/6IKrI-WtX92dxhL0?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x39dbed3a2bd333467115de45665cc57f813c4571?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://ponsfamily.com/launchpad",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/ponsdotfamily",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xd42a491087a15e5afd51feb3606066cc152d2b09",
+          "pairAddress": "0xd42A491087a15E5afd51FEb3606066Cc152d2b09",
+          "labels": [
+            "v3"
+          ],
+          "baseToken": {
+            "address": "0x020bfC650A365f8BB26819deAAbF3E21291018b4",
+            "name": "Cash Cat",
+            "symbol": "CASHCAT"
+          },
+          "quoteToken": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "name": "WETH",
+            "symbol": "WETH"
+          },
+          "priceNative": "0.00003255",
+          "priceUsd": "0.05444",
+          "txns": {
+            "m5": {
+              "buys": 1,
+              "sells": 31
+            },
+            "h1": {
+              "buys": 63,
+              "sells": 135
+            },
+            "h6": {
+              "buys": 706,
+              "sells": 813
+            },
+            "h24": {
+              "buys": 4439,
+              "sells": 4626
+            }
+          },
+          "volume": {
+            "h24": 1905065.6,
+            "h6": 308730.54,
+            "h1": 87307.25,
+            "m5": 2491.41
+          },
+          "priceChange": {
+            "m5": -0.02,
+            "h1": 0.04,
+            "h6": 1.7,
+            "h24": -9.61
+          },
+          "liquidity": {
+            "base": 8742425,
+            "quote": 216.5751,
+            "usd": 838226.58
+          },
+          "fdv": 53762654,
+          "marketCap": 53762654,
+          "pairCreatedAt": 1782934722000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/Lq7a3pS9Wn8EuGp0?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/PfcMZWxAGU7_TDa8?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x020bfc650a365f8bb26819deaabf3e21291018b4?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://cashcat.cc/",
+                "label": "Website"
+              },
+              {
+                "url": "https://letscash.fun/",
+                "label": "Letscash"
+              },
+              {
+                "url": "https://www.reddit.com/r/cashcattoken/s/L8GOOuy9Ch",
+                "label": ""
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/cashcat_token",
+                "type": "twitter"
+              },
+              {
+                "url": "https://t.me/cashcat_robinhood",
+                "type": "telegram"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "ramses",
+          "url": "https://dexscreener.com/robinhood/0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269",
+          "pairAddress": "0xf2A0bE59AB76b96f957bd5E5b967F2B75e8dB269",
+          "labels": [
+            "v3"
+          ],
+          "baseToken": {
+            "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+            "name": "Pons",
+            "symbol": "PONS"
+          },
+          "quoteToken": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "name": "Global Dollar",
+            "symbol": "USDG"
+          },
+          "priceNative": "0.1158",
+          "priceUsd": "0.1158",
+          "txns": {
+            "m5": {
+              "buys": 7,
+              "sells": 35
+            },
+            "h1": {
+              "buys": 169,
+              "sells": 166
+            },
+            "h6": {
+              "buys": 1084,
+              "sells": 1079
+            },
+            "h24": {
+              "buys": 5252,
+              "sells": 5685
+            }
+          },
+          "volume": {
+            "h24": 3141322.09,
+            "h6": 531656.57,
+            "h1": 100505.47,
+            "m5": 11284.33
+          },
+          "priceChange": {
+            "m5": -0.35,
+            "h1": 2.74,
+            "h6": 3.78,
+            "h24": -0.81
+          },
+          "liquidity": {
+            "base": 3010873,
+            "quote": 185043,
+            "usd": 533848.45
+          },
+          "fdv": 77317924,
+          "marketCap": 77317924,
+          "pairCreatedAt": 1786419242000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/dkmXs8KYMyMXjuU1?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/6IKrI-WtX92dxhL0?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x39dbed3a2bd333467115de45665cc57f813c4571?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://ponsfamily.com/launchpad",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/ponsdotfamily",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071",
+          "pairAddress": "0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071",
+          "labels": [
+            "v4"
+          ],
+          "baseToken": {
+            "address": "0x385F4f8ae47651ce5F58F5265395a669f8281e18",
+            "name": "A Meme Coin",
+            "symbol": "MEME"
+          },
+          "quoteToken": {
+            "address": "0x05a3d1Cd21d0C88145E82600E62e7E496e0F222B",
+            "name": "AMC Entertainment • Robinhood Token",
+            "symbol": "AMC"
+          },
+          "priceNative": "0.001204",
+          "priceUsd": "0.003631",
+          "txns": {
+            "m5": {
+              "buys": 6,
+              "sells": 9
+            },
+            "h1": {
+              "buys": 35,
+              "sells": 34
+            },
+            "h6": {
+              "buys": 149,
+              "sells": 175
+            },
+            "h24": {
+              "buys": 853,
+              "sells": 872
+            }
+          },
+          "volume": {
+            "h24": 317540.47,
+            "h6": 76023.68,
+            "h1": 4918.13,
+            "m5": 600.53
+          },
+          "priceChange": {
+            "m5": -0.15,
+            "h1": -1.86,
+            "h6": -10.41,
+            "h24": 3.24
+          },
+          "liquidity": {
+            "base": 108916605,
+            "quote": 117280,
+            "usd": 749118.05
+          },
+          "fdv": 3631900,
+          "marketCap": 3631900,
+          "pairCreatedAt": 1788467405000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/pPWqEwHoGm1tbUMt?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/EgZ4MljLIgeFBbZb?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x385f4f8ae47651ce5f58f5265395a669f8281e18?timestamp=1796197800000",
+            "websites": [],
+            "socials": [
+              {
+                "url": "https://x.com/amemecoinrh",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "ramses",
+          "url": "https://dexscreener.com/robinhood/0x51b6ca77deae9f17c1d89edfb301ae50053c57a5",
+          "pairAddress": "0x51B6Ca77DEaE9f17c1D89EdFb301AE50053C57A5",
+          "labels": [
+            "v3"
+          ],
+          "baseToken": {
+            "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+            "name": "Pons",
+            "symbol": "PONS"
+          },
+          "quoteToken": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "name": "WETH",
+            "symbol": "WETH"
+          },
+          "priceNative": "0.00006924",
+          "priceUsd": "0.1158",
+          "txns": {
+            "m5": {
+              "buys": 5,
+              "sells": 12
+            },
+            "h1": {
+              "buys": 93,
+              "sells": 80
+            },
+            "h6": {
+              "buys": 400,
+              "sells": 369
+            },
+            "h24": {
+              "buys": 2211,
+              "sells": 2129
+            }
+          },
+          "volume": {
+            "h24": 267251.68,
+            "h6": 42616.39,
+            "h1": 9336.74,
+            "m5": 852.08
+          },
+          "priceChange": {
+            "m5": -0.2,
+            "h1": 2.78,
+            "h6": 3.63,
+            "h24": -0.96
+          },
+          "liquidity": {
+            "base": 756977,
+            "quote": 48.1272,
+            "usd": 168158.44
+          },
+          "fdv": 77291265,
+          "marketCap": 77291265,
+          "pairCreatedAt": 1786050083000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/dkmXs8KYMyMXjuU1?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/6IKrI-WtX92dxhL0?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x39dbed3a2bd333467115de45665cc57f813c4571?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://ponsfamily.com/launchpad",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/ponsdotfamily",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x9cc8c4f6118419a27f113723f1dea646685be55f",
+          "pairAddress": "0x9cc8c4F6118419A27f113723F1DeA646685Be55F",
+          "labels": [
+            "v3"
+          ],
+          "baseToken": {
+            "address": "0xc6911796042b15d7Fa4F6CDe69e245DdCd3d9c31",
+            "name": "Virtuals Protocol",
+            "symbol": "VIRTUAL"
+          },
+          "quoteToken": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "name": "WETH",
+            "symbol": "WETH"
+          },
+          "priceNative": "0.0002117",
+          "priceUsd": "0.3540",
+          "txns": {
+            "m5": {
+              "buys": 1,
+              "sells": 5
+            },
+            "h1": {
+              "buys": 47,
+              "sells": 48
+            },
+            "h6": {
+              "buys": 291,
+              "sells": 258
+            },
+            "h24": {
+              "buys": 1437,
+              "sells": 1430
+            }
+          },
+          "volume": {
+            "h24": 400476.4,
+            "h6": 81858.78,
+            "h1": 16893.88,
+            "m5": 558.41
+          },
+          "priceChange": {
+            "m5": 0.13,
+            "h1": 0.24,
+            "h6": 0.92,
+            "h24": -2.42
+          },
+          "liquidity": {
+            "base": 503972,
+            "quote": 1.7225,
+            "usd": 181332.1
+          },
+          "fdv": 2601039,
+          "marketCap": 233127033,
+          "pairCreatedAt": 1783155036000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/dRXf25JXQ23dihCf?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/ilMFrSDQUJAQd2i_?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://www.virtuals.io/",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://twitter.com/virtuals_io",
+                "type": "twitter"
+              },
+              {
+                "url": "https://t.me/virtuals",
+                "type": "telegram"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x654e4143e82a5824445ade0824351c2a9acd95a8",
+          "pairAddress": "0x654E4143e82a5824445Ade0824351C2A9ACD95a8",
+          "labels": [
+            "v3"
+          ],
+          "baseToken": {
+            "address": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
+            "name": "Circle Internet Group • Robinhood Token",
+            "symbol": "CRCL"
+          },
+          "quoteToken": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "name": "Global Dollar",
+            "symbol": "USDG"
+          },
+          "priceNative": "48.7352",
+          "priceUsd": "48.73",
+          "txns": {
+            "m5": {
+              "buys": 2,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 11,
+              "sells": 15
+            },
+            "h6": {
+              "buys": 134,
+              "sells": 156
+            },
+            "h24": {
+              "buys": 973,
+              "sells": 1009
+            }
+          },
+          "volume": {
+            "h24": 820747.07,
+            "h6": 97602.1,
+            "h1": 9873.11,
+            "m5": 797.25
+          },
+          "priceChange": {
+            "m5": 0.04,
+            "h1": -0.1,
+            "h6": -0.82,
+            "h24": -3.61
+          },
+          "liquidity": {
+            "base": 30060,
+            "quote": 175493,
+            "usd": 1640493.74
+          },
+          "fdv": 8212542,
+          "marketCap": 8212542,
+          "pairCreatedAt": 1786727379000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/jOEYO0vtG-IN76Rl?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/azZPxyGuYwxsiEVc?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5?timestamp=1796197800000",
+            "websites": [],
+            "socials": []
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c",
+          "pairAddress": "0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c",
+          "labels": [
+            "v4"
+          ],
+          "baseToken": {
+            "address": "0x51250B135174Ca09450EC01c4afF73CF69DBb590",
+            "name": "NovaAI",
+            "symbol": "NOVAAI"
+          },
+          "quoteToken": {
+            "address": "0x0000000000000000000000000000000000000000",
+            "name": "Ether",
+            "symbol": "ETH"
+          },
+          "priceNative": "0.0002177",
+          "priceUsd": "0.3641",
+          "txns": {
+            "m5": {
+              "buys": 2,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 18,
+              "sells": 11
+            },
+            "h6": {
+              "buys": 114,
+              "sells": 83
+            },
+            "h24": {
+              "buys": 184,
+              "sells": 170
+            }
+          },
+          "volume": {
+            "h24": 261262.69,
+            "h6": 180310.24,
+            "h1": 21415.62,
+            "m5": 247.95
+          },
+          "priceChange": {
+            "m5": 0.52,
+            "h1": 0.66,
+            "h6": 2.34,
+            "h24": -2.79
+          },
+          "liquidity": {
+            "base": 1984105,
+            "quote": 432.004975,
+            "usd": 1445073.54
+          },
+          "fdv": 316456812,
+          "marketCap": 316456812,
+          "pairCreatedAt": 1787100257000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/O6VxRxB69JE5aCmh?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/MAKgZSISrdM78ZyJ?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x51250b135174ca09450ec01c4aff73cf69dbb590?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://www.novaai-robinhood.com/",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/NOVAAI_77",
+                "type": "twitter"
+              },
+              {
+                "url": "https://t.me/NOVAAI99",
+                "type": "telegram"
+              },
+              {
+                "url": "https://www.tiktok.com/@novaai_99",
+                "type": "tiktok"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+          "pairAddress": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+          "labels": [
+            "v4"
+          ],
+          "baseToken": {
+            "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+            "name": "Pons",
+            "symbol": "PONS"
+          },
+          "quoteToken": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "name": "Global Dollar",
+            "symbol": "USDG"
+          },
+          "priceNative": "0.1160",
+          "priceUsd": "0.1160",
+          "txns": {
+            "m5": {
+              "buys": 3,
+              "sells": 3
+            },
+            "h1": {
+              "buys": 50,
+              "sells": 4
+            },
+            "h6": {
+              "buys": 164,
+              "sells": 122
+            },
+            "h24": {
+              "buys": 943,
+              "sells": 1179
+            }
+          },
+          "volume": {
+            "h24": 370481.01,
+            "h6": 37619.78,
+            "h1": 7116.62,
+            "m5": 1006.4
+          },
+          "priceChange": {
+            "m5": 0.07,
+            "h1": 2.81,
+            "h6": 3.74,
+            "h24": -0.82
+          },
+          "liquidity": {
+            "base": 2138475,
+            "quote": 86521,
+            "usd": 334786.53
+          },
+          "fdv": 77482018,
+          "marketCap": 77482018,
+          "pairCreatedAt": 1784338933000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/dkmXs8KYMyMXjuU1?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/6IKrI-WtX92dxhL0?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x39dbed3a2bd333467115de45665cc57f813c4571?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://ponsfamily.com/launchpad",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/ponsdotfamily",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xed50bdeea8adc232f159486192a4157281d722ff",
+          "pairAddress": "0xEd50bDeeA8aDC232f159486192a4157281D722ff",
+          "labels": [
+            "v3"
+          ],
+          "baseToken": {
+            "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+            "name": "Pons",
+            "symbol": "PONS"
+          },
+          "quoteToken": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "name": "WETH",
+            "symbol": "WETH"
+          },
+          "priceNative": "0.00006937",
+          "priceUsd": "0.1160",
+          "txns": {
+            "m5": {
+              "buys": 7,
+              "sells": 10
+            },
+            "h1": {
+              "buys": 136,
+              "sells": 23
+            },
+            "h6": {
+              "buys": 414,
+              "sells": 256
+            },
+            "h24": {
+              "buys": 2270,
+              "sells": 1969
+            }
+          },
+          "volume": {
+            "h24": 822550.23,
+            "h6": 134791.55,
+            "h1": 29859.63,
+            "m5": 3785
+          },
+          "priceChange": {
+            "m5": 0.17,
+            "h1": 2.7,
+            "h6": 3.66,
+            "h24": -0.82
+          },
+          "liquidity": {
+            "base": 3969309,
+            "quote": 124.6029,
+            "usd": 668954.25
+          },
+          "fdv": 77438051,
+          "marketCap": 77438051,
+          "pairCreatedAt": 1784216377000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/dkmXs8KYMyMXjuU1?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/6IKrI-WtX92dxhL0?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x39dbed3a2bd333467115de45665cc57f813c4571?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://ponsfamily.com/launchpad",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/ponsdotfamily",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e",
+          "pairAddress": "0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e",
+          "labels": [
+            "v4"
+          ],
+          "baseToken": {
+            "address": "0xfCE34D21A92069100E3226638140706cF03a266E",
+            "name": "Goldstein",
+            "symbol": "GLDSTN"
+          },
+          "quoteToken": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "name": "Global Dollar",
+            "symbol": "USDG"
+          },
+          "priceNative": "0.006576",
+          "priceUsd": "0.006576",
+          "txns": {
+            "m5": {
+              "buys": 3,
+              "sells": 8
+            },
+            "h1": {
+              "buys": 76,
+              "sells": 37
+            },
+            "h6": {
+              "buys": 296,
+              "sells": 298
+            },
+            "h24": {
+              "buys": 1427,
+              "sells": 1635
+            }
+          },
+          "volume": {
+            "h24": 326460.49,
+            "h6": 69533.17,
+            "h1": 8498.04,
+            "m5": 974.98
+          },
+          "priceChange": {
+            "m5": -0.21,
+            "h1": 0.69,
+            "h6": 3.36,
+            "h24": 4.66
+          },
+          "liquidity": {
+            "base": 87835153,
+            "quote": 90850,
+            "usd": 668476.14
+          },
+          "fdv": 6576211,
+          "marketCap": 2624539,
+          "pairCreatedAt": 1789392024000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/QA5IdJNaUWGPoko9?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/dyfhQOElRMBaPne9?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0xfce34d21a92069100e3226638140706cf03a266e?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://www.goldsteingroup.xyz/",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/GldstnOnChain",
+                "type": "twitter"
+              },
+              {
+                "url": "https://discord.gg/goldsteingroup",
+                "type": "discord"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xe79228d6cae086a58bf5b22220b454e5d1ca4f13da767ea5bbe032d5a1e82e8a",
+          "pairAddress": "0xe79228d6cae086a58bf5b22220b454e5d1ca4f13da767ea5bbe032d5a1e82e8a",
+          "labels": [
+            "v4"
+          ],
+          "baseToken": {
+            "address": "0x2d8d6F4A93AcD7a916A5a654ec8b690bA3B3EAdd",
+            "name": "Statics",
+            "symbol": "STATICS"
+          },
+          "quoteToken": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "name": "WETH",
+            "symbol": "WETH"
+          },
+          "priceNative": "0.000001198",
+          "priceUsd": "0.001994",
+          "txns": {
+            "m5": {
+              "buys": 0,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 5,
+              "sells": 0
+            },
+            "h6": {
+              "buys": 59,
+              "sells": 4
+            },
+            "h24": {
+              "buys": 310,
+              "sells": 42
+            }
+          },
+          "volume": {
+            "h24": 363815.74,
+            "h6": 60308.96,
+            "h1": 31.02
+          },
+          "priceChange": {
+            "h1": -0.09,
+            "h6": -3.66,
+            "h24": -12.64
+          },
+          "liquidity": {
+            "base": 701864748,
+            "quote": 51.09681,
+            "usd": 1484814.33
+          },
+          "fdv": 1994390,
+          "marketCap": 1522679,
+          "pairCreatedAt": 1787858668000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/Qz1Ng4vCRN0gABM3?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/CkQuJ8oyB-K2iLp3?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x2d8d6f4a93acd7a916a5a654ec8b690ba3b3eadd?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://staticsprotocol.com",
+                "label": "Website"
+              },
+              {
+                "url": "https://docs.staticsprotocol.com",
+                "label": "Docs"
+              },
+              {
+                "url": "https://opensea.io/collection/statics-operators",
+                "label": "OpenSea"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/staticsprotocol",
+                "type": "twitter"
+              },
+              {
+                "url": "https://t.me/EqualFi",
+                "type": "telegram"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xdf0d52d5a2d5c9ac2e2e0d61641b11909f5a7b5eea1e9cee75c886cb6cc5edb1",
+          "pairAddress": "0xdf0d52d5a2d5c9ac2e2e0d61641b11909f5a7b5eea1e9cee75c886cb6cc5edb1",
+          "labels": [
+            "v4"
+          ],
+          "baseToken": {
+            "address": "0xE08739259de3B3864417DCdEa9f4aAEDDb8eddb9",
+            "name": "Ape.fun",
+            "symbol": "APE"
+          },
+          "quoteToken": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "name": "WETH",
+            "symbol": "WETH"
+          },
+          "priceNative": "0.000001218",
+          "priceUsd": "0.002032",
+          "txns": {
+            "m5": {
+              "buys": 0,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 0
+            },
+            "h6": {
+              "buys": 13,
+              "sells": 14
+            },
+            "h24": {
+              "buys": 127,
+              "sells": 128
+            }
+          },
+          "volume": {
+            "h24": 646380.46,
+            "h6": 67385
+          },
+          "priceChange": {
+            "h6": -1.57,
+            "h24": -4
+          },
+          "liquidity": {
+            "base": 37127653,
+            "quote": 43.5685,
+            "usd": 148136.1
+          },
+          "fdv": 2032691,
+          "marketCap": 2032691,
+          "pairCreatedAt": 1792962589000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/kyZoMLWvDtgih9J9?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/0wYU2_ARDeRz9yc-?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0xe08739259de3b3864417dcdea9f4aaeddb8eddb9?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://ape.fun",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/ApesHaveFun",
+                "type": "twitter"
+              },
+              {
+                "url": "https://t.me/ApesHaveFun",
+                "type": "telegram"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "metric",
+          "url": "https://dexscreener.com/robinhood/0x769847cb712af540429842af45e2e4d4df5f3993",
+          "pairAddress": "0x769847CB712Af540429842aF45E2E4d4Df5f3993",
+          "baseToken": {
+            "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+            "name": "Pons",
+            "symbol": "PONS"
+          },
+          "quoteToken": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "name": "Global Dollar",
+            "symbol": "USDG"
+          },
+          "priceNative": "0.1159",
+          "priceUsd": "0.1159",
+          "txns": {
+            "m5": {
+              "buys": 0,
+              "sells": 0
+            },
+            "h1": {
+              "buys": 17,
+              "sells": 6
+            },
+            "h6": {
+              "buys": 81,
+              "sells": 69
+            },
+            "h24": {
+              "buys": 1019,
+              "sells": 540
+            }
+          },
+          "volume": {
+            "h24": 298637.4,
+            "h6": 42543.61,
+            "h1": 6539.63
+          },
+          "priceChange": {
+            "h1": 2.99,
+            "h6": 3.89,
+            "h24": -0.71
+          },
+          "liquidity": {
+            "base": 39587,
+            "quote": 2729.1779,
+            "usd": 7320.5
+          },
+          "fdv": 77404784,
+          "marketCap": 77404784,
+          "pairCreatedAt": 1794768511000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/dkmXs8KYMyMXjuU1?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/6IKrI-WtX92dxhL0?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x39dbed3a2bd333467115de45665cc57f813c4571?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://ponsfamily.com/launchpad",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/ponsdotfamily",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "metric",
+          "url": "https://dexscreener.com/robinhood/0xc90def489673a3ab0c4ce61cf75d8635938847a7",
+          "pairAddress": "0xc90dEf489673A3AB0C4Ce61Cf75d8635938847a7",
+          "baseToken": {
+            "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+            "name": "Pons",
+            "symbol": "PONS"
+          },
+          "quoteToken": {
+            "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "name": "Global Dollar",
+            "symbol": "USDG"
+          },
+          "priceNative": "0.1162",
+          "priceUsd": "0.1162",
+          "txns": {
+            "m5": {
+              "buys": 1,
+              "sells": 1
+            },
+            "h1": {
+              "buys": 14,
+              "sells": 15
+            },
+            "h6": {
+              "buys": 84,
+              "sells": 144
+            },
+            "h24": {
+              "buys": 604,
+              "sells": 837
+            }
+          },
+          "volume": {
+            "h24": 275139.17,
+            "h6": 61494.02,
+            "h1": 16669.24,
+            "m5": 769.94
+          },
+          "priceChange": {
+            "m5": 0.13,
+            "h1": 3.13,
+            "h6": 3.65,
+            "h24": -0.44
+          },
+          "liquidity": {
+            "base": 23147,
+            "quote": 1452.7173,
+            "usd": 4143.33
+          },
+          "fdv": 77576953,
+          "marketCap": 77576953,
+          "pairCreatedAt": 1795780309000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/dkmXs8KYMyMXjuU1?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/6IKrI-WtX92dxhL0?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0x39dbed3a2bd333467115de45665cc57f813c4571?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://ponsfamily.com/launchpad",
+                "label": "Website"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/ponsdotfamily",
+                "type": "twitter"
+              }
+            ]
+          }
+        },
+        {
+          "chainId": "robinhood",
+          "dexId": "uniswap",
+          "url": "https://dexscreener.com/robinhood/0xe40d98d88038e0b844f844dce6ae3c79ec01ec53",
+          "pairAddress": "0xE40d98D88038e0B844f844dce6Ae3c79ec01ec53",
+          "labels": [
+            "v2"
+          ],
+          "baseToken": {
+            "address": "0xf2915d1e3C1B0c769d0c756Ec43F1c1f6c99cD03",
+            "name": "Arrow",
+            "symbol": "ARROW"
+          },
+          "quoteToken": {
+            "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+            "name": "WETH",
+            "symbol": "WETH"
+          },
+          "priceNative": "0.0001273",
+          "priceUsd": "0.2130",
+          "txns": {
+            "m5": {
+              "buys": 2,
+              "sells": 2
+            },
+            "h1": {
+              "buys": 14,
+              "sells": 25
+            },
+            "h6": {
+              "buys": 107,
+              "sells": 182
+            },
+            "h24": {
+              "buys": 1155,
+              "sells": 1550
+            }
+          },
+          "volume": {
+            "h24": 532333.53,
+            "h6": 48116.4,
+            "h1": 8374.36,
+            "m5": 944.18
+          },
+          "priceChange": {
+            "m5": -0.15,
+            "h1": 7.32,
+            "h6": 12.81,
+            "h24": 30.59
+          },
+          "liquidity": {
+            "base": 339415,
+            "quote": 43.2314,
+            "usd": 144610.88
+          },
+          "fdv": 2130295,
+          "marketCap": 1920568,
+          "pairCreatedAt": 1783121057000,
+          "info": {
+            "imageUrl": "https://cdn.dexscreener.com/cms/images/qVNDzbSwL8Gxq58J?width=800&height=800&quality=95&format=auto",
+            "header": "https://cdn.dexscreener.com/cms/images/TwDdJQ8xWGxTb7qA?width=1500&height=500&quality=95&format=auto",
+            "openGraph": "https://cdn.dexscreener.com/token-images/og/robinhood/0xf2915d1e3c1b0c769d0c756ec43f1c1f6c99cd03?timestamp=1796197800000",
+            "websites": [
+              {
+                "url": "https://www.arrowfinance.io/",
+                "label": "Website"
+              },
+              {
+                "url": "https://arrowfinance.io/docs",
+                "label": "Docs"
+              }
+            ],
+            "socials": [
+              {
+                "url": "https://x.com/arrowfinanceio",
+                "type": "twitter"
+              },
+              {
+                "url": "https://t.me/arrowfinanceio",
+                "type": "telegram"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

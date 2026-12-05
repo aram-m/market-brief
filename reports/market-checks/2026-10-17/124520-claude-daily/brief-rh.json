@@ -1,0 +1,1181 @@
+{
+  "schemaVersion": 1,
+  "scope": "rh",
+  "stage": "list",
+  "title": "Robinhood market brief",
+  "chainLabel": "Robinhood",
+  "runId": "2026-10-17T124520-claude-daily",
+  "producer": "claude-local",
+  "timezone": "Asia/Yerevan",
+  "discoveryUrl": "https://dexscreener.com/robinhood?rankBy=trendingScoreH6&order=desc&minMarketCap=1000000&minAge=72&min24HVol=250000&profile=1",
+  "discoveryAt": "2026-10-17T08:47:24.468Z",
+  "metricsAt": "2026-10-17T08:48:30.027Z",
+  "researchCompletedAt": null,
+  "dateLabel": "17 Oct 2026",
+  "timeLabels": {
+    "discovery": "12:47",
+    "metrics": "12:48",
+    "research": null
+  },
+  "coverage": {
+    "displayed": 24,
+    "hidden": 2,
+    "discoveredPools": 50,
+    "resolvedPools": 50,
+    "marketStatus": "complete"
+  },
+  "research": {
+    "researched": 0,
+    "complete": 0,
+    "partial": 0,
+    "incomplete": 0,
+    "notResearched": 24
+  },
+  "comparison": {
+    "prior": {
+      "runId": "2026-10-17T124429-claude-daily",
+      "path": "2026-10-17/124429-claude-daily",
+      "observedAt": "2026-10-17T08:46:48.098Z",
+      "discoveredPools": 50
+    },
+    "newlySurfaced": [],
+    "noLongerQualifying": [],
+    "reason": null
+  },
+  "materialLabels": [],
+  "pageSize": 12,
+  "disclaimer": "Not financial advice. Market data from Dexscreener; project statements are the projects' own claims unless marked verified.",
+  "rows": [
+    {
+      "rank": 1,
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "name": "Pons",
+      "symbol": "PONS",
+      "url": "https://dexscreener.com/robinhood/0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 214424725,
+        "text": "$214M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 12972598.31,
+        "text": "$13.0M",
+        "label": null
+      },
+      "liquidity": {
+        "value": 9539271.4,
+        "text": "$9.5M",
+        "label": null
+      },
+      "change24h": {
+        "value": -6.94,
+        "text": "-6.9%"
+      },
+      "price": {
+        "value": 0.3175,
+        "text": "$0.3175"
+      },
+      "pools": 7,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $13.0M is 1.4× pooled liquidity $9.5M",
+          "7 qualifying pools on uniswap, ramses, metric, quoted in WETH, USDG",
+          "Oldest qualifying pool created 2026-07-13 (95.5 days before the read); pool creation, not a launch date",
+          "FDV differs across pools: $213M to $315M",
+          "Also the quote token in 1 pool credited to AI ($1.3M 24h volume, not counted here)",
+          "Previous compatible scan (2026-10-17): 24h volume $13.0M, 24h change -6.9%, 7 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 2,
+      "id": "robinhood:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+      "name": "Artificial Inu",
+      "symbol": "AI",
+      "url": "https://dexscreener.com/robinhood/0xcbdfea90430a30ee4469c9902e120a77e7c7e4711d5643671c1d1957f2f1ce27",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 90505684,
+        "text": "$90.5M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 7156402.38,
+        "text": "$7.2M",
+        "label": null
+      },
+      "liquidity": {
+        "value": 5676558.52,
+        "text": "$5.7M",
+        "label": null
+      },
+      "change24h": {
+        "value": -15.63,
+        "text": "-15.6%"
+      },
+      "price": {
+        "value": 0.09132,
+        "text": "$0.09132"
+      },
+      "pools": 7,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $7.2M is 1.3× pooled liquidity $5.7M",
+          "7 qualifying pools on uniswap, metric, quoted in NVDA, WETH, PONS, USDG, ETH",
+          "Oldest qualifying pool created 2026-07-14 (94.6 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $7.2M, 24h change -15.6%, 7 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 3,
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "name": "Cash Cat",
+      "symbol": "CASHCAT",
+      "url": "https://dexscreener.com/robinhood/0xa70fc67c9f69da90b63a0e4c05d229954574e313",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 113005094,
+        "text": "$113M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 4679330.11,
+        "text": "$4.7M",
+        "label": null
+      },
+      "liquidity": {
+        "value": 5107495.39,
+        "text": "$5.1M",
+        "label": null
+      },
+      "change24h": {
+        "value": -4.68,
+        "text": "-4.7%"
+      },
+      "price": {
+        "value": 0.1144,
+        "text": "$0.1144"
+      },
+      "pools": 5,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $4.7M is 0.9× pooled liquidity $5.1M",
+          "5 qualifying pools on uniswap, ramses, quoted in WETH, USDG",
+          "Oldest qualifying pool created 2026-06-18 (120.5 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $4.7M, 24h change -4.7%, 5 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 4,
+      "id": "robinhood:0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+      "name": "Hookr.fun",
+      "symbol": "HOOKR",
+      "url": "https://dexscreener.com/robinhood/0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 29283058,
+        "text": "$29.3M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 2623969.49,
+        "text": "$2.6M",
+        "label": null
+      },
+      "liquidity": {
+        "value": 1445683.19,
+        "text": "$1.4M",
+        "label": null
+      },
+      "change24h": {
+        "value": -7.15,
+        "text": "-7.2%"
+      },
+      "price": {
+        "value": 0.02946,
+        "text": "$0.02946"
+      },
+      "pools": 2,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $2.6M is 1.8× pooled liquidity $1.4M",
+          "2 qualifying pools on uniswap, quoted in ETH, WETH",
+          "Oldest qualifying pool created 2026-08-06 (72.2 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $2.6M, 24h change -7.3%, 2 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 5,
+      "id": "robinhood:0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3",
+      "name": "Orbio.so",
+      "symbol": "ORBIO",
+      "url": "https://dexscreener.com/robinhood/0xea9f200e13055b82f175f44f592c4c13dd8c9d9320a66487d3c5cd90d68550ef",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 32402703,
+        "text": "$32.4M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 2588907.51,
+        "text": "$2.6M",
+        "label": null
+      },
+      "liquidity": {
+        "value": 1460201.83,
+        "text": "$1.5M",
+        "label": null
+      },
+      "change24h": {
+        "value": 10.46,
+        "text": "+10.5%"
+      },
+      "price": {
+        "value": 0.0341,
+        "text": "$0.03410"
+      },
+      "pools": 4,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $2.6M is 1.8× pooled liquidity $1.5M",
+          "4 qualifying pools on uniswap, ramses, quoted in USDG, NVDA",
+          "Oldest qualifying pool created 2026-09-01 (46.3 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $2.6M, 24h change +9.2%, 4 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 6,
+      "id": "robinhood:0x5b81efe5e0ba2b31c0ed843b908a2c45fe6e14c5",
+      "name": "astronaut",
+      "symbol": "astro",
+      "url": "https://dexscreener.com/robinhood/0x3416b8d8aa6ae642ffdc2f65165ff479d4bd3007",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 2698634,
+        "text": "$2.7M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 1688031.29,
+        "text": "$1.7M",
+        "label": null
+      },
+      "liquidity": {
+        "value": 167503.52,
+        "text": "$168K",
+        "label": null
+      },
+      "change24h": {
+        "value": 45.87,
+        "text": "+45.9%"
+      },
+      "price": {
+        "value": 0.004679,
+        "text": "$0.004679"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $1.7M is 10.1× pooled liquidity $168K",
+          "1 qualifying pool on uniswap, quoted in WETH",
+          "Oldest qualifying pool created 2026-09-08 (38.7 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $1.7M, 24h change +44.5%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 7,
+      "id": "robinhood:0x94641b97010608c3827fb058074889f19868ff33",
+      "name": "Commander Vrax",
+      "symbol": "VRAX",
+      "url": "https://dexscreener.com/robinhood/0x435ea42b2792a22de296bee4e8013f4fa102f0cc04983443ff79549f847db577",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 5181915,
+        "text": "$5.2M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 1338004.44,
+        "text": "$1.3M",
+        "label": null
+      },
+      "liquidity": {
+        "value": 515519.63,
+        "text": "$516K",
+        "label": null
+      },
+      "change24h": {
+        "value": -27.85,
+        "text": "-27.9%"
+      },
+      "price": {
+        "value": 0.005181,
+        "text": "$0.005181"
+      },
+      "pools": 3,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $1.3M is 2.6× pooled liquidity $516K",
+          "3 qualifying pools on uniswap, quoted in USDG",
+          "Oldest qualifying pool created 2026-09-29 (17.4 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $1.3M, 24h change -28.5%, 3 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 8,
+      "id": "robinhood:0x88ad8ddf1e3898412146a534538d418c6f8a9062",
+      "name": "STANDARD",
+      "symbol": "STANDARD",
+      "url": "https://dexscreener.com/robinhood/0xc73f3cd3fb68288e63f008e08ef69caa0437224e420963c6aeb4526178e87ad9",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 19072072,
+        "text": "$19.1M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 612713.74,
+        "text": "$613K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 12860598.46,
+        "text": "$12.9M",
+        "label": null
+      },
+      "change24h": {
+        "value": -5.78,
+        "text": "-5.8%"
+      },
+      "price": {
+        "value": 0.2316,
+        "text": "$0.2316"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $613K is 0× pooled liquidity $12.9M",
+          "1 qualifying pool on uniswap, quoted in ETH",
+          "Oldest qualifying pool created 2026-09-15 (32.3 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $613K, 24h change -5.8%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 9,
+      "id": "robinhood:0x7859dfc99f4db48e1aecd8cb1a42f1ba0b0a7012",
+      "name": "GENIE AI",
+      "symbol": "GENIE",
+      "url": "https://dexscreener.com/robinhood/0xcef3b7e11fa0c1849c77021e73a0067d7d5301b072d9e8e3df7c70640b8fb878",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 3781451,
+        "text": "$3.8M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 586205.56,
+        "text": "$586K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 356395.86,
+        "text": "$356K",
+        "label": null
+      },
+      "change24h": {
+        "value": 11.2,
+        "text": "+11.2%"
+      },
+      "price": {
+        "value": 0.003781,
+        "text": "$0.003781"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $586K is 1.6× pooled liquidity $356K",
+          "1 qualifying pool on uniswap, quoted in ETH",
+          "Oldest qualifying pool created 2026-10-01 (15.8 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $586K, 24h change +11.5%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 10,
+      "id": "robinhood:0xb8fa8010833463aac5595b55b9045479239eff79",
+      "name": "what the hook?",
+      "symbol": "WTH",
+      "url": "https://dexscreener.com/robinhood/0x79723a75c401d5c3ad66b0d0837739e502f08799ebf6a503e6e4d0827b3eb7e5",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 7141320,
+        "text": "$7.1M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 510368.44,
+        "text": "$510K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 877544.24,
+        "text": "$878K",
+        "label": null
+      },
+      "change24h": {
+        "value": 14.03,
+        "text": "+14.0%"
+      },
+      "price": {
+        "value": 34.46,
+        "text": "$34.46"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $510K is 0.6× pooled liquidity $878K",
+          "1 qualifying pool on uniswap, quoted in WETH",
+          "Oldest qualifying pool created 2026-08-04 (74.4 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $510K, 24h change +13.9%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 11,
+      "id": "robinhood:0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31",
+      "name": "Virtuals Protocol",
+      "symbol": "VIRTUAL",
+      "url": "https://dexscreener.com/robinhood/0x9cc8c4f6118419a27f113723f1dea646685be55f",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 440094053,
+        "text": "$440M",
+        "label": ">FDV"
+      },
+      "volume24h": {
+        "value": 413978.34,
+        "text": "$414K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 184982.67,
+        "text": "$185K",
+        "label": null
+      },
+      "change24h": {
+        "value": -3.86,
+        "text": "-3.9%"
+      },
+      "price": {
+        "value": 0.6684,
+        "text": "$0.6684"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $414K is 2.2× pooled liquidity $185K",
+          "1 qualifying pool on uniswap, quoted in WETH",
+          "Oldest qualifying pool created 2026-07-04 (105.0 days before the read); pool creation, not a launch date",
+          "Reported market cap $440M exceeds FDV $5.0M (88.89×) on the most liquid pool; valuation unreconciled",
+          "Previous compatible scan (2026-10-17): 24h volume $415K, 24h change -3.9%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 12,
+      "id": "robinhood:0xb9972ca7188e511174947e3936a5315ac7073277",
+      "name": "Prologue",
+      "symbol": "PROLOGUE",
+      "url": "https://dexscreener.com/robinhood/0x8651e656738064177752a395dbde2b2a9e3fc469edc2a9212e6060c0990bb7eb",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 4711878,
+        "text": "$4.7M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 410239.62,
+        "text": "$410K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 477113.28,
+        "text": "$477K",
+        "label": null
+      },
+      "change24h": {
+        "value": 11.58,
+        "text": "+11.6%"
+      },
+      "price": {
+        "value": 0.004711,
+        "text": "$0.004711"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $410K is 0.9× pooled liquidity $477K",
+          "1 qualifying pool on uniswap, quoted in ETH",
+          "Oldest qualifying pool created 2026-08-17 (60.7 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $410K, 24h change +11.6%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 13,
+      "id": "robinhood:0xfce34d21a92069100e3226638140706cf03a266e",
+      "name": "Goldstein",
+      "symbol": "GLDSTN",
+      "url": "https://dexscreener.com/robinhood/0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 1338031,
+        "text": "$1.3M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 359667.27,
+        "text": "$360K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 483616.97,
+        "text": "$484K",
+        "label": null
+      },
+      "change24h": {
+        "value": 17.29,
+        "text": "+17.3%"
+      },
+      "price": {
+        "value": 0.004263,
+        "text": "$0.004263"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $360K is 0.7× pooled liquidity $484K",
+          "1 qualifying pool on uniswap, quoted in USDG",
+          "Oldest qualifying pool created 2026-09-14 (32.8 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $358K, 24h change +19.4%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 14,
+      "id": "robinhood:0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+      "name": "Boner Coin",
+      "symbol": "BONER",
+      "url": "https://dexscreener.com/robinhood/0x9c89b04303dfa76f3f6fb02c2b77be0e8a00ab8fa00d507119acd54ab3e8640d",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 16901330,
+        "text": "$16.9M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 356519.29,
+        "text": "$357K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 1372234.27,
+        "text": "$1.4M",
+        "label": null
+      },
+      "change24h": {
+        "value": -1.87,
+        "text": "-1.9%"
+      },
+      "price": {
+        "value": 0.0169,
+        "text": "$0.01690"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $357K is 0.3× pooled liquidity $1.4M",
+          "1 qualifying pool on uniswap, quoted in HIMS",
+          "Oldest qualifying pool created 2026-08-20 (57.5 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $357K, 24h change -1.9%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 15,
+      "id": "robinhood:0x0339f5459fc690ac85f1782e15782a151b4a9e1b",
+      "name": "Robinhood Wallet",
+      "symbol": "WALLET",
+      "url": "https://dexscreener.com/robinhood/0x9501a20bedb8bea0798fe5d4c411f5e270965d49",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 23071675,
+        "text": "$23.1M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 353266.61,
+        "text": "$353K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 2380502.75,
+        "text": "$2.4M",
+        "label": null
+      },
+      "change24h": {
+        "value": 11.99,
+        "text": "+12.0%"
+      },
+      "price": {
+        "value": 0.0244,
+        "text": "$0.02440"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $353K is 0.1× pooled liquidity $2.4M",
+          "1 qualifying pool on uniswap, quoted in WETH",
+          "Oldest qualifying pool created 2026-07-10 (99.3 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $354K, 24h change +12.1%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 16,
+      "id": "robinhood:0xc60ba256b44334a0cd2c7242e98b88f031abb006",
+      "name": "Programmable",
+      "symbol": "V4",
+      "url": "https://dexscreener.com/robinhood/0x3df16f271060e4941c0386047def159f42e629dc0455db623c5b363eeacbcc1d",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 3594123,
+        "text": "$3.6M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 346734.32,
+        "text": "$347K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 350435.21,
+        "text": "$350K",
+        "label": null
+      },
+      "change24h": {
+        "value": -16.57,
+        "text": "-16.6%"
+      },
+      "price": {
+        "value": 0.003835,
+        "text": "$0.003835"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $347K is 1× pooled liquidity $350K",
+          "1 qualifying pool on uniswap, quoted in ETH",
+          "Oldest qualifying pool created 2026-09-04 (43.3 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $347K, 24h change -16.6%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 17,
+      "id": "robinhood:0x385f4f8ae47651ce5f58f5265395a669f8281e18",
+      "name": "A Meme Coin",
+      "symbol": "MEME",
+      "url": "https://dexscreener.com/robinhood/0xe2c12a7379706a291cadaaec1d22458be2f7239d",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 11411864,
+        "text": "$11.4M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 344536.66,
+        "text": "$345K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 74256.43,
+        "text": "$74.3K",
+        "label": null
+      },
+      "change24h": {
+        "value": -14.07,
+        "text": "-14.1%"
+      },
+      "price": {
+        "value": 0.01141,
+        "text": "$0.01141"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $345K is 4.6× pooled liquidity $74.3K",
+          "1 qualifying pool on uniswap, quoted in WETH",
+          "Oldest qualifying pool created 2026-09-07 (40.1 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $346K, 24h change -14.6%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 18,
+      "id": "robinhood:0xedbf91223639800bcd5756815caf908df3b890be",
+      "name": "Priors Agents",
+      "symbol": "PRIORS",
+      "url": "https://dexscreener.com/robinhood/0x9be7ab27227e115085b0949a819a73f6963ddc6da0c6204d37757c24297706e8",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 9007213,
+        "text": "$9.0M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 331319.19,
+        "text": "$331K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 185428.49,
+        "text": "$185K",
+        "label": null
+      },
+      "change24h": {
+        "value": -9.99,
+        "text": "-10.0%"
+      },
+      "price": {
+        "value": 0.009007,
+        "text": "$0.009007"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $331K is 1.8× pooled liquidity $185K",
+          "1 qualifying pool on uniswap, quoted in USDG",
+          "Oldest qualifying pool created 2026-09-25 (22.2 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $331K, 24h change -10.0%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 19,
+      "id": "robinhood:0xe8ffd7e24187f72afb08d75b1bb13088a989a791",
+      "name": "Delta",
+      "symbol": "DELTA",
+      "url": "https://dexscreener.com/robinhood/0xd64fbda67e1015df43fa5e49f02ca844729e5f94",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 11620017,
+        "text": "$11.6M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 319062.22,
+        "text": "$319K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 962500.71,
+        "text": "$963K",
+        "label": null
+      },
+      "change24h": {
+        "value": -5.6,
+        "text": "-5.6%"
+      },
+      "price": {
+        "value": 0.01291,
+        "text": "$0.01291"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $319K is 0.3× pooled liquidity $963K",
+          "1 qualifying pool on uniswap, quoted in WETH",
+          "Oldest qualifying pool created 2026-07-31 (77.4 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $320K, 24h change -5.7%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 20,
+      "id": "robinhood:0x812486eaea648819853f8e372dc9f1516c7868bd",
+      "name": "ubik",
+      "symbol": "UBIK",
+      "url": "https://dexscreener.com/robinhood/0x4aaa4f57bec2b6e67dac42909c8c4f9a6ddaf02bb63f8dcbbafb35316731d2a7",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 9095391,
+        "text": "$9.1M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 318486.75,
+        "text": "$318K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 299215.9,
+        "text": "$299K",
+        "label": null
+      },
+      "change24h": {
+        "value": 14.65,
+        "text": "+14.7%"
+      },
+      "price": {
+        "value": 0.009095,
+        "text": "$0.009095"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $318K is 1.1× pooled liquidity $299K",
+          "1 qualifying pool on uniswap, quoted in USDG",
+          "Oldest qualifying pool created 2026-09-18 (28.5 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $318K, 24h change +14.7%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 21,
+      "id": "robinhood:0x56910d4409f3a0c78c64dd8d0545ff0705389870",
+      "name": "The Index",
+      "symbol": "Index",
+      "url": "https://dexscreener.com/robinhood/0xd29893ffac8b29ec4db2cfe0cdb3fe1377c028ff",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 9361656,
+        "text": "$9.4M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 285037.8,
+        "text": "$285K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 310572.1,
+        "text": "$311K",
+        "label": null
+      },
+      "change24h": {
+        "value": -14.93,
+        "text": "-14.9%"
+      },
+      "price": {
+        "value": 0.009547,
+        "text": "$0.009547"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $285K is 0.9× pooled liquidity $311K",
+          "1 qualifying pool on uniswap, quoted in WETH",
+          "Oldest qualifying pool created 2026-07-10 (98.4 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $285K, 24h change -15.0%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 22,
+      "id": "robinhood:0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
+      "name": "ROBINCAT",
+      "symbol": "ROBINCAT",
+      "url": "https://dexscreener.com/robinhood/0x05c53aa8db4ac905381ba999d92a40a13fc0bc93b5d0a287ca16dc107bd8d11b",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 2167013,
+        "text": "$2.2M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 277976.01,
+        "text": "$278K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 119632.11,
+        "text": "$120K",
+        "label": null
+      },
+      "change24h": {
+        "value": 64.16,
+        "text": "+64.2%"
+      },
+      "price": {
+        "value": 0.002167,
+        "text": "$0.002167"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $278K is 2.3× pooled liquidity $120K",
+          "1 qualifying pool on uniswap, quoted in USDG",
+          "Oldest qualifying pool created 2026-08-31 (46.4 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $278K, 24h change +64.1%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 23,
+      "id": "robinhood:0x000050e18ffa3f8f7ad170eb9cef160eb3ed1111",
+      "name": "Torch",
+      "symbol": "TORCH",
+      "url": "https://dexscreener.com/robinhood/0x1649550af1e3363b4c25236434530af7e6886b183e1f574a98fdd1d04d287a2d",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 3121087,
+        "text": "$3.1M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 274928.9,
+        "text": "$275K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 1013589.99,
+        "text": "$1.0M",
+        "label": null
+      },
+      "change24h": {
+        "value": 18.57,
+        "text": "+18.6%"
+      },
+      "price": {
+        "value": 0.003195,
+        "text": "$0.003195"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $275K is 0.3× pooled liquidity $1.0M",
+          "1 qualifying pool on uniswap, quoted in ETH",
+          "Oldest qualifying pool created 2026-10-10 (6.6 days before the read); pool creation, not a launch date; recent pool",
+          "Previous compatible scan (2026-10-17): 24h volume $275K, 24h change +18.6%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    },
+    {
+      "rank": 24,
+      "id": "robinhood:0x5cb6f181081301b44905f3ae15419112ecabd8a6",
+      "name": "pipedog",
+      "symbol": "PIPEDOG",
+      "url": "https://dexscreener.com/robinhood/0xb7f10f74b39291b9290b779978e19a7637c742d6",
+      "valuation": {
+        "metric": "marketCap",
+        "value": 10262366,
+        "text": "$10.3M",
+        "label": null
+      },
+      "volume24h": {
+        "value": 252293.85,
+        "text": "$252K",
+        "label": null
+      },
+      "liquidity": {
+        "value": 5135783.34,
+        "text": "$5.1M",
+        "label": null
+      },
+      "change24h": {
+        "value": -9.74,
+        "text": "-9.7%"
+      },
+      "price": {
+        "value": 0.0008312,
+        "text": "$0.0008312"
+      },
+      "pools": 1,
+      "researched": false,
+      "comment": null,
+      "note": {
+        "status": "not researched",
+        "launchLabel": null,
+        "measured": [
+          "24h volume $252K is 0× pooled liquidity $5.1M",
+          "1 qualifying pool on uniswap, quoted in WETH",
+          "Oldest qualifying pool created 2026-07-28 (80.5 days before the read); pool creation, not a launch date",
+          "Previous compatible scan (2026-10-17): 24h volume $252K, 24h change -9.7%, 1 pools"
+        ],
+        "claims": [],
+        "aiView": null,
+        "gaps": []
+      }
+    }
+  ]
+}
