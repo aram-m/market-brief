@@ -24,6 +24,11 @@ function measuredFacts(row, {metricsAt, chainFacts, prior, recentPoolDays = 7} =
     if (flag.code === "mcapExceedsFdv") add("valuation", `Reported market cap ${formatUsd(row.marketCap)} exceeds FDV ${formatUsd(row.fdv)} (${flag.ratio}×) on the most liquid pool; valuation unreconciled`);
     if (flag.code === "fdvSpread") add("fdvSpread", `FDV differs across pools: ${formatUsd(flag.min)} to ${formatUsd(flag.max)}`);
     if (flag.code === "changeSpread") add("changeSpread", `24h change ranges ${formatPercent(flag.min)} to ${formatPercent(flag.max)} across pools`);
+    if (flag.code === "quotePricingSuspect") {
+      const where = flag.valuationPool ? "the most liquid pool (source of price, market cap and 24h change)" : `${flag.pools.length} of its pool${flag.pools.length === 1 ? "" : "s"}`;
+      const peers = flag.quotes.map(q => `${q.extremePools} of ${q.quotedPools} ${q.symbol || "quote-token"}-quoted pool${q.quotedPools === 1 ? "" : "s"}`).join(" and ");
+      add("quotePricing", `24h change ${flag.change24h.map(formatPercent).join(", ")} on ${where}, quoted in ${flag.quotes.map(q => q.symbol || q.id).join(", ")}; ${peers} in this scan report a 24h change of ±${flag.thresholdPct.toLocaleString("en-US")}% or more, so USD figures from these pools may be mispriced`);
+    }
     if (flag.code === "volumePartial") add("volumePartial", `24h volume sums ${flag.pools} pools; the others reported no value`);
     if (flag.code === "liquidityPartial") add("liquidityPartial", `Liquidity sums ${flag.pools} pools; the others reported no value`);
     if (flag.code === "suspectedStableNotExcluded") add("suspectedStable", "Name or symbol resembles a stablecoin, but the contract is not on the exclusion list, so the row is kept");

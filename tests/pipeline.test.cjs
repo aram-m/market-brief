@@ -83,8 +83,10 @@ for (const scope of ["sol", "rh"]) {
 test("display exclusions hide exactly the saved IDs and keep raw rows", () => {
   const sol = fixture("sol").obs;
   const rh = fixture("rh").obs;
-  assert.equal(sol.counts.displayedTokens, 19);
-  assert.equal(sol.counts.hiddenTokens, 8);
+  assert.equal(sol.counts.displayedTokens, 18);
+  assert.equal(sol.counts.hiddenTokens, 9);
+  assert.equal(sol.rows.filter(r => r.hiddenBy === "preference").length, 8);
+  assert.equal(sol.counts.autoHiddenTokens, 1);
   assert.equal(rh.counts.displayedTokens, 7);
   assert.equal(sol.rows.length, 27);
   assert.ok(rh.rows.find(r => r.symbol === "CRCL").hidden);
@@ -136,6 +138,65 @@ test("valuation flags: market cap above FDV is surfaced as a measured fact", () 
   const facts = measuredFacts(ore, {metricsAt: obs.metrics.window.to});
   assert.ok(facts.some(f => f.key === "measured:valuation"));
   assert.ok(facts.find(f => f.key === "measured:poolAge").text.includes("not a launch date"));
+});
+
+test("a row priced from a pool with an extreme 24h change in a non-stable quote is hidden automatically; values are kept", () => {
+  // Same pattern as the MET-quoted Solana pools on 17 Oct 2026: every pool quoted in one token at about +500,000%.
+  const {obs} = fixture("sol", responses => { for (const r of responses) for (const p of r.pairs) if (p.quoteToken.symbol === "ZEC") p.priceChange.h24 = 500000; });
+  const mask = obs.rows.find(r => r.symbol === "MASK");
+  const qp = mask.flags.find(f => f.code === "quotePricingSuspect");
+  assert.equal(qp.valuationPool, true);
+  assert.deepEqual(qp.quotes.map(q => [q.symbol, q.extremePools, q.quotedPools]), [["ZEC", 2, 2]]);
+  assert.equal(mask.hidden, true);
+  assert.equal(mask.hiddenBy, "quotePricing");
+  assert.equal(mask.change24h, 500000);
+  assert.equal(obs.counts.autoHidden.quotePricing, 1);
+  assert.equal(obs.counts.displayedTokens, 17);
+  // NEAR is also ZEC-quoted but already hidden by preference; a saved preference keeps precedence.
+  assert.equal(obs.rows.find(r => r.symbol === "NEAR").hiddenBy, "preference");
+  assert.ok(obs.rows.filter(r => r.symbol !== "MASK" && r.symbol !== "NEAR").every(r => !r.flags.some(f => f.code === "quotePricingSuspect")));
+  assert.match(measuredFacts(mask, {metricsAt: obs.metrics.window.to}).find(f => f.key === "measured:quotePricing").text, /2 of 2 ZEC-quoted pools/);
+  const brief = buildBrief({scope: "sol", scopeCfg: config.scopes.sol, config, run: {runId: "test-run", producer: "claude-test"}, observations: obs, evidence: null, research: null, comparison: null, measuredByToken: {}});
+  assert.ok(!brief.rows.some(r => r.symbol === "MASK"));
+  assert.ok(brief.materialLabels.some(l => l.startsWith("Hidden automatically: MASK") && l.includes("2 of 2 ZEC-quoted pools")));
+  // A stable or native quote never triggers it: SOL-quoted pools at the same change stay visible and unflagged.
+  const sol = fixture("sol", responses => { for (const r of responses) for (const p of r.pairs) if (p.quoteToken.symbol === "SOL") p.priceChange.h24 = 500000; }).obs;
+  assert.ok(sol.rows.every(r => !r.flags.some(f => f.code === "quotePricingSuspect") && r.hiddenBy !== "quotePricing"));
+});
+
+test("an extreme non-stable-quoted pool that is not the row's main pool only labels the sums it feeds", () => {
+  // ORE's main pool gets real liquidity so the volume-over-liquidity rule does not hide the row first.
+  const {obs} = fixture("sol", responses => { for (const r of responses) for (const p of r.pairs) if (p.baseToken.symbol === "ORE") {
+    if (p.quoteToken.symbol === "STONK") p.priceChange.h24 = -20000;
+    if (p.quoteToken.symbol === "GLDx") p.liquidity.usd = 1000000;
+  } });
+  const ore = obs.rows.find(r => r.symbol === "ORE");
+  const qp = ore.flags.find(f => f.code === "quotePricingSuspect");
+  assert.equal(qp.valuationPool, false);
+  assert.equal(ore.hidden, false);
+  const brief = buildBrief({scope: "sol", scopeCfg: config.scopes.sol, config, run: {runId: "test-run", producer: "claude-test"}, observations: obs, evidence: null, research: null, comparison: null, measuredByToken: {}});
+  const row = brief.rows.find(r => r.symbol === "ORE");
+  assert.equal(row.volume24h.label, "STONK pricing?");
+  assert.equal(row.change24h.label, null);
+  assert.equal(row.valuation.label, ">FDV");
+  assert.ok(brief.materialLabels.some(l => l.startsWith("ORE: part of the 24h volume")));
+  assert.match(renderMarkdown(brief), /\(STONK pricing\?\)/);
+});
+
+test("rows whose 24h volume is over 100x pooled liquidity are hidden automatically and named in the brief", () => {
+  const {obs} = fixture("sol");
+  const ore = obs.rows.find(r => r.symbol === "ORE");
+  const f = ore.flags.find(x => x.code === "volumeExceedsLiquidity");
+  assert.equal(f.ratio, 130.3);
+  assert.equal(ore.hiddenBy, "volumeToLiquidity");
+  assert.match(ore.hiddenReason, /130\.3x pooled liquidity/);
+  assert.ok(obs.rows.filter(r => r.symbol !== "ORE").every(r => !r.flags.some(x => x.code === "volumeExceedsLiquidity")));
+  const brief = buildBrief({scope: "sol", scopeCfg: config.scopes.sol, config, run: {runId: "test-run", producer: "claude-test"}, observations: obs, evidence: null, research: null, comparison: null, measuredByToken: {}});
+  assert.ok(!brief.rows.some(r => r.symbol === "ORE"));
+  assert.ok(brief.materialLabels.includes("Hidden automatically: ORE (130.3×) — 24h volume is over 100× pooled liquidity"));
+  // With real liquidity on its main pool, the same row stays visible.
+  const pref = fixture("sol", responses => { for (const r of responses) for (const p of r.pairs) if (p.baseToken.symbol === "ORE" && p.quoteToken.symbol === "GLDx") p.liquidity.usd = 1000000; }).obs;
+  assert.equal(pref.rows.find(r => r.symbol === "ORE").hidden, false);
 });
 
 test("pair fetch retries retryable errors, records reasons and respects the call budget", async () => {
@@ -220,6 +281,12 @@ test("markdown paginates at 12 rows and the widget is a fragment", () => {
   const widget = renderWidget(brief);
   assert.ok(!/<!doctype|<html|<body/i.test(widget));
   assert.ok(widget.includes("sendPrompt"));
+  for (const k of ["r", "n", "v", "o", "l", "c", "p"]) assert.ok(widget.includes(`data-key="${k}"`), k);
+  const payload = JSON.parse(widget.match(/<script type="application\/json">([\s\S]*?)<\/script>/)[1]);
+  const first = brief.rows[0];
+  assert.equal(payload.rows[0].on, first.volume24h.value);
+  assert.equal(payload.rows[0].cn, first.change24h.value);
+  assert.ok(payload.rows.every(r => r.on === null || typeof r.on === "number"));
 });
 
 test("HTML extraction keeps meta and og descriptions from JavaScript-only pages", () => {

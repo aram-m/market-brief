@@ -3,6 +3,18 @@ const {finite, toNumber, round, tokenId} = require("./util.cjs");
 
 const STABLE_HINT = /^(usd|usdc|usdt|usde|usds|dai|fdusd|tusd|pyusd|usdg|usd1|usdv|eurc)$|stable|tether|usd coin/i;
 const HOUR = 3600 * 1000;
+// A 24h change this large on a pool quoted in a non-stable, non-native token usually means Dexscreener converted
+// that quote token to USD wrongly (17 Oct 2026: every MET-quoted Solana pool showed about +500,000%). When that pool
+// is the row's most liquid one, its price, market cap and 24h change are unusable, so the row is hidden automatically
+// (user request, 17 Oct 2026). Otherwise only the affected sums are labelled. Values are never changed.
+const QUOTE_PRICING_CHANGE_PCT = 10000;
+// 24h volume above this multiple of pooled liquidity points to wash trading or a broken liquidity figure; such rows
+// are hidden automatically (user request, 17 Oct 2026: ORE at 146x and IdleMine at 235x).
+const VOLUME_TO_LIQUIDITY_MAX = 100;
+const AUTO_HIDE_REASONS = {
+  quotePricing: flag => `automatic: price, market cap and 24h change come from a ${flag.quotes.map(q => q.symbol || q.id).join("/")}-quoted pool reporting a 24h change of ±${flag.thresholdPct}% or more`,
+  volumeToLiquidity: flag => `automatic: 24h volume is ${flag.ratio === null ? "positive with no pooled liquidity" : `${flag.ratio}x pooled liquidity`}, above the ${flag.maxRatio}x limit`,
+};
 
 function sumField(pools, get) {
   const values = pools.map(get).filter(finite);
@@ -76,6 +88,18 @@ function aggregate({scope, scopeCfg, config, discovery, requests, responses, exc
   const okTimes = requests.filter(r => r.ok && r.receivedAt).map(r => r.receivedAt).sort();
   const metricsAt = okTimes.length ? okTimes[okTimes.length - 1] : null;
 
+  // Per non-excluded quote token: how many resolved pools use it and how many show an extreme 24h change.
+  const quoteStats = new Map();
+  for (const p of byPair.values()) {
+    const quoteId = p.quoteToken && p.quoteToken.address ? idOf(p.quoteToken.address) : null;
+    if (!quoteId || excluded.has(quoteId)) continue;
+    if (!quoteStats.has(quoteId)) quoteStats.set(quoteId, {symbol: p.quoteToken.symbol || null, quotedPools: 0, extremePools: 0});
+    const stats = quoteStats.get(quoteId);
+    stats.quotedPools++;
+    const change = toNumber(p.priceChange && p.priceChange.h24);
+    if (finite(change) && Math.abs(change) >= QUOTE_PRICING_CHANGE_PCT) stats.extremePools++;
+  }
+
   const groups = new Map();
   const excludedPools = [];
   const quotedIn = new Map();
@@ -110,13 +134,26 @@ function aggregate({scope, scopeCfg, config, discovery, requests, responses, exc
     if (finite(v.marketCap) && finite(v.fdv) && v.marketCap > v.fdv * 1.01) flags.push({code: "mcapExceedsFdv", ratio: round(v.marketCap / v.fdv, 2)});
     if (fdvs.length > 1 && Math.max(...fdvs) / Math.min(...fdvs) > 1.1) flags.push({code: "fdvSpread", min: Math.min(...fdvs), max: Math.max(...fdvs)});
     if (changes.length > 1 && Math.max(...changes) - Math.min(...changes) >= 10) flags.push({code: "changeSpread", min: Math.min(...changes), max: Math.max(...changes)});
+    const suspect = pools.filter(p => p.quote.address && quoteStats.has(idOf(p.quote.address)) && finite(p.change24h) && Math.abs(p.change24h) >= QUOTE_PRICING_CHANGE_PCT);
+    if (suspect.length) {
+      const quotes = [...new Set(suspect.map(p => idOf(p.quote.address)))].map(q => ({id: q, ...quoteStats.get(q)}));
+      flags.push({code: "quotePricingSuspect", thresholdPct: QUOTE_PRICING_CHANGE_PCT, valuationPool: suspect.includes(v), pools: suspect.map(p => p.pairAddress), change24h: suspect.map(p => p.change24h), quotes});
+    }
     const volume24h = sumField(pools, p => p.volume24h);
     const liquidity = sumField(pools, p => p.liquidityUsd);
     if (volume24h.partial) flags.push({code: "volumePartial", pools: `${volume24h.poolsWithValue}/${volume24h.poolsTotal}`});
     if (liquidity.partial) flags.push({code: "liquidityPartial", pools: `${liquidity.poolsWithValue}/${liquidity.poolsTotal}`});
+    if (finite(volume24h.value) && finite(liquidity.value) && volume24h.value > VOLUME_TO_LIQUIDITY_MAX * liquidity.value) {
+      flags.push({code: "volumeExceedsLiquidity", ratio: liquidity.value > 0 ? round(volume24h.value / liquidity.value, 1) : null, maxRatio: VOLUME_TO_LIQUIDITY_MAX});
+    }
     if (!created.length) flags.push({code: "poolCreationUnavailable"});
     if (STABLE_HINT.test(lead.baseToken.symbol || "") || STABLE_HINT.test(lead.baseToken.name || "")) flags.push({code: "suspectedStableNotExcluded"});
     const hiddenEntry = hidden.get(id);
+    // A saved preference wins; then the automatic rules, in order.
+    const qp = flags.find(f => f.code === "quotePricingSuspect");
+    const vl = flags.find(f => f.code === "volumeExceedsLiquidity");
+    const autoFlag = qp && qp.valuationPool ? ["quotePricing", qp] : vl ? ["volumeToLiquidity", vl] : null;
+    const hiddenBy = hiddenEntry ? "preference" : autoFlag ? autoFlag[0] : null;
     rows.push({
       id,
       chain,
@@ -143,8 +180,9 @@ function aggregate({scope, scopeCfg, config, discovery, requests, responses, exc
       pools,
       alsoQuotedIn: (quotedIn.get(id) || []).filter(ref => ref.baseId !== id),
       info: {websites: (withInfo.raw.info && withInfo.raw.info.websites) || [], socials: (withInfo.raw.info && withInfo.raw.info.socials) || []},
-      hidden: !!hiddenEntry,
-      hiddenReason: hiddenEntry ? (hiddenEntry.reason || "saved display preference") : null,
+      hidden: !!hiddenBy,
+      hiddenBy,
+      hiddenReason: hiddenEntry ? (hiddenEntry.reason || "saved display preference") : autoFlag ? AUTO_HIDE_REASONS[autoFlag[0]](autoFlag[1]) : null,
     });
   }
   rows.sort(compareRows);
@@ -180,6 +218,8 @@ function aggregate({scope, scopeCfg, config, discovery, requests, responses, exc
       excludedPools: excludedPools.length,
       tokens: rows.length,
       hiddenTokens: rows.length - displayed.length,
+      autoHiddenTokens: rows.filter(r => r.hiddenBy && r.hiddenBy !== "preference").length,
+      autoHidden: Object.fromEntries(Object.keys(AUTO_HIDE_REASONS).map(k => [k, rows.filter(r => r.hiddenBy === k).length])),
       displayedTokens: displayed.length,
     },
     unresolvedPools: unresolved,
@@ -190,4 +230,4 @@ function aggregate({scope, scopeCfg, config, discovery, requests, responses, exc
   };
 }
 
-module.exports = {aggregate, compareRows, sumField};
+module.exports = {aggregate, compareRows, sumField, QUOTE_PRICING_CHANGE_PCT, VOLUME_TO_LIQUIDITY_MAX};

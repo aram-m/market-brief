@@ -38,7 +38,10 @@ function compareScans({reportsRoot, current, hidden}) {
   if (!prior) {
     return {scope: current.scope, prior: null, reason: "no compatible prior Claude scan (same scope, discovery URL and schema) is available", newlySurfaced: [], noLongerQualifying: [], priorByToken: {}};
   }
-  const eligible = rows => rows.filter(r => !hidden.has(r.id));
+  // Automatic hides count on both sides, so a row hidden by a numeric rule is not reported as dropped.
+  const auto = r => !!r.hiddenBy && r.hiddenBy !== "preference";
+  const autoNow = new Set(current.rows.filter(auto).map(r => r.id));
+  const eligible = rows => rows.filter(r => !hidden.has(r.id) && !autoNow.has(r.id) && !auto(r));
   const now = eligible(current.rows);
   const before = eligible(prior.obs.rows);
   const beforeIds = new Set(before.map(r => r.id));
